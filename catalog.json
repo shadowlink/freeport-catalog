@@ -186,8 +186,8 @@
       "box_art": null,
       "ra_supported": true,
       "quality_signals": {
-        "downloads": 430161,
-        "stars": 7821,
+        "downloads": 430668,
+        "stars": 7823,
         "age_days": 1149,
         "releases": 7,
         "contributors": 5,
@@ -257,8 +257,8 @@
       },
       "box_art": null,
       "quality_signals": {
-        "downloads": 2688415,
-        "stars": 6256,
+        "downloads": 2689832,
+        "stars": 6255,
         "age_days": 1730,
         "releases": 54,
         "contributors": 5,
@@ -328,9 +328,9 @@
       },
       "box_art": null,
       "quality_signals": {
-        "downloads": 792987,
-        "stars": 2590,
-        "age_days": 1126,
+        "downloads": 793345,
+        "stars": 2591,
+        "age_days": 1127,
         "releases": 16,
         "contributors": 5,
         "ai": false,
@@ -401,9 +401,9 @@
       },
       "box_art": null,
       "quality_signals": {
-        "downloads": 264767,
-        "stars": 2528,
-        "age_days": 982,
+        "downloads": 264908,
+        "stars": 2525,
+        "age_days": 983,
         "releases": 3,
         "contributors": 5,
         "ai": false,
@@ -471,9 +471,9 @@
       "wiki": "Perfect Dark",
       "box_art": null,
       "quality_signals": {
-        "downloads": 27297,
+        "downloads": 27352,
         "stars": 2132,
-        "age_days": 1243,
+        "age_days": 1244,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -539,9 +539,9 @@
       "wiki": "Super Mario 64",
       "box_art": null,
       "quality_signals": {
-        "downloads": 1785908,
-        "stars": 1602,
-        "age_days": 1142,
+        "downloads": 1786558,
+        "stars": 1601,
+        "age_days": 1143,
         "releases": 16,
         "contributors": 5,
         "ai": false,
@@ -604,9 +604,9 @@
       "wiki": "Driver 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 81347,
-        "stars": 1485,
-        "age_days": 2233,
+        "downloads": 81376,
+        "stars": 1484,
+        "age_days": 2234,
         "releases": 14,
         "contributors": 5,
         "ai": false,
@@ -678,9 +678,9 @@
       "box_art": null,
       "ra_supported": true,
       "quality_signals": {
-        "downloads": 165447,
+        "downloads": 165544,
         "stars": 2168,
-        "age_days": 665,
+        "age_days": 666,
         "releases": 3,
         "contributors": 5,
         "ai": false,
@@ -748,8 +748,8 @@
       },
       "box_art": null,
       "quality_signals": {
-        "downloads": 24252,
-        "stars": 343,
+        "downloads": 24263,
+        "stars": 344,
         "age_days": 941,
         "releases": 11,
         "contributors": 2,
@@ -816,7 +816,7 @@
       "wiki": "Ganbare Goemon: Neo Momoyama Bakufu no Odori",
       "box_art": null,
       "quality_signals": {
-        "downloads": 26863,
+        "downloads": 26890,
         "stars": 348,
         "age_days": 671,
         "releases": 5,
@@ -892,9 +892,9 @@
       "ra_supported": true,
       "ra_beta": true,
       "quality_signals": {
-        "downloads": 18563,
-        "stars": 295,
-        "age_days": 606,
+        "downloads": 18583,
+        "stars": 294,
+        "age_days": 607,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -959,8 +959,8 @@
       "wiki": "Skate 3",
       "box_art": null,
       "quality_signals": {
-        "downloads": 167521,
-        "stars": 1876,
+        "downloads": 167735,
+        "stars": 1879,
         "age_days": 194,
         "releases": 11,
         "contributors": 1,
@@ -1025,7 +1025,7 @@
       "wiki": "Castlevania: Symphony of the Night",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36436,
+        "downloads": 36469,
         "stars": 451,
         "age_days": 192,
         "releases": 26,
@@ -1093,7 +1093,7 @@
       "wiki": "The Legend of Dragoon",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36863,
+        "downloads": 36972,
         "stars": 611,
         "age_days": 1934,
         "releases": 7,
@@ -1159,7 +1159,7 @@
       "wiki": "Tomb Raider (videojuego de 1996)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 57396,
+        "downloads": 57402,
         "stars": 1059,
         "age_days": 2137,
         "releases": 100,
@@ -1225,8 +1225,8 @@
       "wiki": "Sonic Mania",
       "box_art": null,
       "quality_signals": {
-        "downloads": 83045,
-        "stars": 852,
+        "downloads": 83086,
+        "stars": 853,
         "age_days": 2498,
         "releases": 3,
         "contributors": 5,
@@ -1291,8 +1291,8 @@
       "wiki": "Carmageddon",
       "box_art": null,
       "quality_signals": {
-        "downloads": 13099,
-        "stars": 1269,
+        "downloads": 13125,
+        "stars": 1268,
         "age_days": 2604,
         "releases": 13,
         "contributors": 5,
@@ -1355,7 +1355,7 @@
       "quality_signals": {
         "downloads": 3697,
         "stars": 138,
-        "age_days": 1943,
+        "age_days": 1944,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -1404,8 +1404,8 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "nightly_b99c5b25",
-        "published_at": "2026-12-16T00:11:32Z"
+        "latest_tag": "nightly_97beb01f",
+        "published_at": "2026-12-16T04:20:38Z"
       },
       "year": 2006,
       "developer": "Eden Games",
@@ -1413,8 +1413,8 @@
       "wiki": "Test Drive Unlimited",
       "box_art": null,
       "quality_signals": {
-        "downloads": 6445,
-        "stars": 202,
+        "downloads": 6536,
+        "stars": 203,
         "age_days": 572,
         "releases": 100,
         "contributors": 5,
@@ -1477,7 +1477,7 @@
       "wiki": "Diablo (videojuego)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 679342,
+        "downloads": 679869,
         "stars": 10113,
         "age_days": 3057,
         "releases": 22,
@@ -1542,9 +1542,9 @@
       "wiki": "Oddworld: Abe's Oddysee",
       "box_art": null,
       "quality_signals": {
-        "downloads": 28220,
+        "downloads": 28233,
         "stars": 461,
-        "age_days": 3115,
+        "age_days": 3116,
         "releases": 10,
         "contributors": 5,
         "ai": false,
@@ -1609,9 +1609,9 @@
       "wiki": "Doom (videojuego de 1993)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 30899,
+        "downloads": 30916,
         "stars": 562,
-        "age_days": 2630,
+        "age_days": 2631,
         "releases": 27,
         "contributors": 4,
         "ai": false,
@@ -1675,8 +1675,8 @@
       "wiki": "The Legend of Zelda: Twilight Princess",
       "box_art": null,
       "quality_signals": {
-        "downloads": 1688426,
-        "stars": 6687,
+        "downloads": 1690017,
+        "stars": 6690,
         "age_days": 381,
         "releases": 24,
         "contributors": 5,
@@ -1748,9 +1748,9 @@
       "ra_supported": true,
       "ra_beta": true,
       "quality_signals": {
-        "downloads": 25533,
-        "stars": 317,
-        "age_days": 332,
+        "downloads": 25546,
+        "stars": 316,
+        "age_days": 333,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -1815,7 +1815,7 @@
       "wiki": "Bomberman Hero",
       "box_art": null,
       "quality_signals": {
-        "downloads": 13571,
+        "downloads": 13579,
         "stars": 130,
         "age_days": 254,
         "releases": 5,
@@ -1888,9 +1888,9 @@
       "ra_supported": true,
       "ra_beta": true,
       "quality_signals": {
-        "downloads": 12869,
+        "downloads": 12903,
         "stars": 186,
-        "age_days": 251,
+        "age_days": 252,
         "releases": 6,
         "contributors": 3,
         "ai": false,
@@ -1955,8 +1955,8 @@
       "wiki": "Snowboard Kids 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 9346,
-        "stars": 119,
+        "downloads": 9353,
+        "stars": 120,
         "age_days": 331,
         "releases": 2,
         "contributors": 2,
@@ -2020,7 +2020,7 @@
       "wiki": "Kameo: Elements of Power",
       "box_art": null,
       "quality_signals": {
-        "downloads": 11307,
+        "downloads": 11342,
         "stars": 104,
         "age_days": 236,
         "releases": 13,
@@ -2092,9 +2092,9 @@
       },
       "box_art": null,
       "quality_signals": {
-        "downloads": 177931,
-        "stars": 983,
-        "age_days": 1190,
+        "downloads": 178209,
+        "stars": 984,
+        "age_days": 1191,
         "releases": 5,
         "contributors": 5,
         "ai": false,
@@ -2155,9 +2155,9 @@
       "wiki": "Sonic Unleashed",
       "box_art": null,
       "quality_signals": {
-        "downloads": 774546,
-        "stars": 5484,
-        "age_days": 806,
+        "downloads": 774951,
+        "stars": 5487,
+        "age_days": 807,
         "releases": 4,
         "contributors": 5,
         "ai": false,
@@ -2218,7 +2218,7 @@
       "wiki": "Dr. Mario 64",
       "box_art": null,
       "quality_signals": {
-        "downloads": 12400,
+        "downloads": 12405,
         "stars": 162,
         "age_days": 363,
         "releases": 1,
@@ -2282,9 +2282,9 @@
       "wiki": "Viva Piñata: Trouble in Paradise",
       "box_art": null,
       "quality_signals": {
-        "downloads": 15327,
+        "downloads": 15342,
         "stars": 283,
-        "age_days": 276,
+        "age_days": 277,
         "releases": 7,
         "contributors": 4,
         "ai": true,
@@ -2407,8 +2407,8 @@
       "wiki": "Banjo-Kazooie: Nuts & Bolts",
       "box_art": null,
       "quality_signals": {
-        "downloads": 31565,
-        "stars": 263,
+        "downloads": 31619,
+        "stars": 264,
         "age_days": 291,
         "releases": 32,
         "contributors": 5,
@@ -2472,7 +2472,7 @@
       "wiki": "Naughty Bear",
       "box_art": null,
       "quality_signals": {
-        "downloads": 7727,
+        "downloads": 7739,
         "stars": 72,
         "age_days": 252,
         "releases": 7,
@@ -2531,8 +2531,8 @@
       "wiki": "Crash Team Racing",
       "box_art": null,
       "quality_signals": {
-        "downloads": 24292,
-        "stars": 460,
+        "downloads": 24308,
+        "stars": 461,
         "age_days": 213,
         "releases": 9,
         "contributors": 5,
@@ -2598,8 +2598,8 @@
       "wiki": "Castlevania: Symphony of the Night",
       "box_art": null,
       "quality_signals": {
-        "downloads": 107763,
-        "stars": 1241,
+        "downloads": 107940,
+        "stars": 1242,
         "age_days": 165,
         "releases": 15,
         "contributors": 5,
@@ -2665,7 +2665,7 @@
       "wiki": "Diddy Kong Racing",
       "box_art": null,
       "quality_signals": {
-        "downloads": 25020,
+        "downloads": 25040,
         "stars": 200,
         "age_days": 138,
         "releases": 16,
@@ -2732,7 +2732,7 @@
       "wiki": "Banjo-Kazooie",
       "box_art": null,
       "quality_signals": {
-        "downloads": 51535,
+        "downloads": 51595,
         "stars": 580,
         "age_days": 748,
         "releases": 8,
@@ -2795,8 +2795,8 @@
       "wiki": "Ape Escape",
       "box_art": null,
       "quality_signals": {
-        "downloads": 15193,
-        "stars": 113,
+        "downloads": 15239,
+        "stars": 115,
         "age_days": 191,
         "releases": 27,
         "contributors": 3,
@@ -2864,9 +2864,9 @@
       "wiki": "The Legend of Zelda: The Minish Cap",
       "box_art": null,
       "quality_signals": {
-        "downloads": 28329,
+        "downloads": 28426,
         "stars": 583,
-        "age_days": 228,
+        "age_days": 229,
         "releases": 2,
         "contributors": 5,
         "ai": false,
@@ -2930,9 +2930,9 @@
       "wiki": "Kirby's Return to Dream Land",
       "box_art": null,
       "quality_signals": {
-        "downloads": 16923,
+        "downloads": 16948,
         "stars": 194,
-        "age_days": 173,
+        "age_days": 174,
         "releases": 1,
         "contributors": 4,
         "ai": false,
@@ -2996,7 +2996,7 @@
       "wiki": "The Simpsons Game",
       "box_art": null,
       "quality_signals": {
-        "downloads": 49302,
+        "downloads": 49455,
         "stars": 483,
         "age_days": 164,
         "releases": 23,
@@ -3061,7 +3061,7 @@
       "box_art": null,
       "rolling_tag": "v0.5.0",
       "quality_signals": {
-        "downloads": 14585,
+        "downloads": 14600,
         "stars": 57,
         "age_days": 164,
         "releases": 21,
@@ -3124,7 +3124,7 @@
       "wiki": "Condemned 2: Bloodshot",
       "box_art": null,
       "quality_signals": {
-        "downloads": 15800,
+        "downloads": 15816,
         "stars": 323,
         "age_days": 135,
         "releases": 14,
@@ -3185,7 +3185,7 @@
       "box_art": null,
       "logo_url": null,
       "quality_signals": {
-        "downloads": 9298,
+        "downloads": 9304,
         "stars": 292,
         "age_days": 718,
         "releases": 1,
@@ -3248,9 +3248,9 @@
       "box_art": null,
       "logo_url": null,
       "quality_signals": {
-        "downloads": 6401,
+        "downloads": 6402,
         "stars": 65,
-        "age_days": 938,
+        "age_days": 939,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -3311,9 +3311,9 @@
       "box_art": null,
       "logo_url": null,
       "quality_signals": {
-        "downloads": 18787,
+        "downloads": 18806,
         "stars": 163,
-        "age_days": 266,
+        "age_days": 267,
         "releases": 8,
         "contributors": 2,
         "ai": false,
@@ -3378,7 +3378,7 @@
       "wiki": "Castlevania: Legacy of Darkness",
       "box_art": null,
       "quality_signals": {
-        "downloads": 17858,
+        "downloads": 17873,
         "stars": 153,
         "age_days": 325,
         "releases": 33,
@@ -3445,9 +3445,9 @@
       "wiki": "Star Wars: X-Wing Alliance",
       "box_art": null,
       "quality_signals": {
-        "downloads": 2728,
+        "downloads": 2776,
         "stars": 217,
-        "age_days": 143,
+        "age_days": 144,
         "releases": 17,
         "contributors": 3,
         "ai": false,
@@ -3509,7 +3509,7 @@
       "wiki": "F-Zero X",
       "box_art": null,
       "quality_signals": {
-        "downloads": 25388,
+        "downloads": 25436,
         "stars": 347,
         "age_days": 178,
         "releases": 11,
@@ -3574,9 +3574,9 @@
       "wiki": "Diddy Kong Racing",
       "box_art": null,
       "quality_signals": {
-        "downloads": 65090,
+        "downloads": 65295,
         "stars": 287,
-        "age_days": 132,
+        "age_days": 133,
         "releases": 21,
         "contributors": 5,
         "ai": false,
@@ -3638,9 +3638,9 @@
       "wiki": "Crash Bandicoot (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 94028,
-        "stars": 373,
-        "age_days": 145,
+        "downloads": 94252,
+        "stars": 374,
+        "age_days": 146,
         "releases": 30,
         "contributors": 3,
         "ai": false,
@@ -3702,9 +3702,9 @@
       "genre": "Matamarcianos",
       "wiki": "Star Fox 64",
       "quality_signals": {
-        "downloads": 240125,
-        "stars": 2167,
-        "age_days": 938,
+        "downloads": 240191,
+        "stars": 2169,
+        "age_days": 939,
         "releases": 2,
         "contributors": 5,
         "ai": false,
@@ -3765,7 +3765,7 @@
       "genre": "Shooter en primera persona",
       "wiki": "Metroid Prime Hunters",
       "quality_signals": {
-        "downloads": 19609,
+        "downloads": 19628,
         "stars": 297,
         "age_days": 136,
         "releases": 53,
@@ -3829,7 +3829,7 @@
       "genre": "Plataformas",
       "wiki": "Tomba!",
       "quality_signals": {
-        "downloads": 10792,
+        "downloads": 10817,
         "stars": 88,
         "age_days": 275,
         "releases": 57,
@@ -3894,7 +3894,7 @@
       "genre": "Juego de cartas",
       "wiki": "Yu-Gi-Oh! Forbidden Memories",
       "quality_signals": {
-        "downloads": 16701,
+        "downloads": 16724,
         "stars": 152,
         "age_days": 118,
         "releases": 31,
@@ -3957,7 +3957,7 @@
       "genre": "Lucha libre",
       "wiki": "WWF No Mercy",
       "quality_signals": {
-        "downloads": 7817,
+        "downloads": 7841,
         "stars": 61,
         "age_days": 154,
         "releases": 6,
@@ -4021,9 +4021,9 @@
       "genre": "Lucha libre",
       "wiki": "WWF WrestleMania 2000",
       "quality_signals": {
-        "downloads": 4292,
+        "downloads": 4301,
         "stars": 27,
-        "age_days": 154,
+        "age_days": 155,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -4085,9 +4085,9 @@
       "genre": "Lucha libre",
       "wiki": "Virtual Pro Wrestling 64",
       "quality_signals": {
-        "downloads": 2345,
+        "downloads": 2349,
         "stars": 13,
-        "age_days": 155,
+        "age_days": 156,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -4147,7 +4147,7 @@
       "genre": "Lucha libre",
       "wiki": "WCW/nWo Revenge",
       "quality_signals": {
-        "downloads": 5165,
+        "downloads": 5173,
         "stars": 36,
         "age_days": 160,
         "releases": 6,
@@ -4211,9 +4211,9 @@
       "genre": "Lucha libre",
       "wiki": "WCW vs. nWo: World Tour",
       "quality_signals": {
-        "downloads": 4828,
+        "downloads": 4839,
         "stars": 50,
-        "age_days": 162,
+        "age_days": 163,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -4274,7 +4274,7 @@
       "genre": "Lucha",
       "wiki": "Soulcalibur II",
       "quality_signals": {
-        "downloads": 27530,
+        "downloads": 27612,
         "stars": 202,
         "age_days": 114,
         "releases": 26,
@@ -4337,9 +4337,9 @@
       "genre": "Survival horror",
       "wiki": "Silent Hill (video game)",
       "quality_signals": {
-        "downloads": 179715,
-        "stars": 972,
-        "age_days": 284,
+        "downloads": 180415,
+        "stars": 975,
+        "age_days": 285,
         "releases": 18,
         "contributors": 5,
         "ai": true,
@@ -4402,7 +4402,7 @@
       "genre": "Lucha",
       "wiki": "Street Fighter Alpha 3",
       "quality_signals": {
-        "downloads": 7354,
+        "downloads": 7358,
         "stars": 88,
         "age_days": 129,
         "releases": 9,
@@ -4467,9 +4467,9 @@
       "genre": "RPG táctico",
       "wiki": "Vandal Hearts",
       "quality_signals": {
-        "downloads": 5149,
+        "downloads": 5172,
         "stars": 72,
-        "age_days": 145,
+        "age_days": 146,
         "releases": 14,
         "contributors": 3,
         "ai": false,
@@ -4530,7 +4530,7 @@
       "genre": "Estrategia",
       "wiki": "Samurai vs. Zombies Defense",
       "quality_signals": {
-        "downloads": 8980,
+        "downloads": 8994,
         "stars": 32,
         "age_days": 735,
         "releases": 3,
@@ -4588,7 +4588,7 @@
         "SDL_VIDEODRIVER": "x11"
       },
       "quality_signals": {
-        "downloads": 77264,
+        "downloads": 77656,
         "stars": 965,
         "age_days": 311,
         "releases": 25,
@@ -4654,7 +4654,7 @@
       "genre": "Simulador de combate espacial",
       "wiki": "Star Wars: TIE Fighter",
       "quality_signals": {
-        "downloads": 2704,
+        "downloads": 2713,
         "stars": 384,
         "age_days": 143,
         "releases": 7,
@@ -4715,7 +4715,7 @@
       "genre": "Lucha",
       "wiki": "X-Men: Mutant Academy 2",
       "quality_signals": {
-        "downloads": 1606,
+        "downloads": 1615,
         "stars": 25,
         "age_days": 115,
         "releases": 2,
@@ -4779,9 +4779,9 @@
       "genre": "Acción",
       "wiki": "Strider 2 (1999 video game)",
       "quality_signals": {
-        "downloads": 3208,
+        "downloads": 3210,
         "stars": 50,
-        "age_days": 113,
+        "age_days": 114,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -4844,9 +4844,9 @@
       "genre": "Combate vehicular",
       "wiki": "Twisted Metal 4",
       "quality_signals": {
-        "downloads": 4992,
+        "downloads": 4998,
         "stars": 38,
-        "age_days": 130,
+        "age_days": 131,
         "releases": 15,
         "contributors": 2,
         "ai": true,
@@ -4909,8 +4909,8 @@
       "genre": "Plataformas",
       "wiki": "Donkey Kong 64",
       "quality_signals": {
-        "downloads": 64380,
-        "stars": 612,
+        "downloads": 64484,
+        "stars": 611,
         "age_days": 190,
         "releases": 4,
         "contributors": 5,
@@ -4972,9 +4972,9 @@
       "genre": "Sigilo",
       "wiki": "Tenchu: Stealth Assassins",
       "quality_signals": {
-        "downloads": 898,
+        "downloads": 900,
         "stars": 38,
-        "age_days": 114,
+        "age_days": 115,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -5102,7 +5102,7 @@
       "genre": "Matamarcianos",
       "wiki": "Einhänder",
       "quality_signals": {
-        "downloads": 4273,
+        "downloads": 4290,
         "stars": 112,
         "age_days": 117,
         "releases": 2,
@@ -5167,7 +5167,7 @@
       "genre": "Plataformas",
       "wiki": "Klonoa: Door to Phantomile",
       "quality_signals": {
-        "downloads": 4511,
+        "downloads": 4529,
         "stars": 48,
         "age_days": 121,
         "releases": 4,
@@ -5232,7 +5232,7 @@
       "genre": "Lucha",
       "wiki": "Marvel vs. Capcom: Clash of Super Heroes",
       "quality_signals": {
-        "downloads": 3932,
+        "downloads": 3967,
         "stars": 20,
         "age_days": 130,
         "releases": 8,
@@ -5297,9 +5297,9 @@
       "genre": "Lucha",
       "wiki": "Star Wars: Masters of Teräs Käsi",
       "quality_signals": {
-        "downloads": 2402,
+        "downloads": 2435,
         "stars": 12,
-        "age_days": 147,
+        "age_days": 148,
         "releases": 8,
         "contributors": 2,
         "ai": true,
@@ -5362,7 +5362,7 @@
       "genre": "Run and gun",
       "wiki": "Metal Slug X",
       "quality_signals": {
-        "downloads": 4156,
+        "downloads": 4160,
         "stars": 17,
         "age_days": 130,
         "releases": 8,
@@ -5427,7 +5427,7 @@
       "genre": "Acción",
       "wiki": "Rampage Through Time",
       "quality_signals": {
-        "downloads": 1700,
+        "downloads": 1701,
         "stars": 13,
         "age_days": 128,
         "releases": 8,
@@ -5492,7 +5492,7 @@
       "genre": "Acción",
       "wiki": "Star Wars Episode I: Jedi Power Battles",
       "quality_signals": {
-        "downloads": 2394,
+        "downloads": 2395,
         "stars": 13,
         "age_days": 129,
         "releases": 3,
@@ -5557,8 +5557,8 @@
       "genre": "Carreras",
       "wiki": "Bomberman Fantasy Race",
       "quality_signals": {
-        "downloads": 2364,
-        "stars": 19,
+        "downloads": 2365,
+        "stars": 20,
         "age_days": 130,
         "releases": 3,
         "contributors": 1,
@@ -5622,7 +5622,7 @@
       "genre": "Acción",
       "wiki": "Bomberman World",
       "quality_signals": {
-        "downloads": 2739,
+        "downloads": 2741,
         "stars": 16,
         "age_days": 129,
         "releases": 8,
@@ -5687,9 +5687,9 @@
       "genre": "Acción",
       "wiki": "Bomberman Party Edition",
       "quality_signals": {
-        "downloads": 2633,
+        "downloads": 2634,
         "stars": 12,
-        "age_days": 145,
+        "age_days": 146,
         "releases": 8,
         "contributors": 1,
         "ai": true,
@@ -5750,7 +5750,7 @@
       "genre": "Plataformas",
       "wiki": "Tomba! 2: The Evil Swine Return",
       "quality_signals": {
-        "downloads": 4621,
+        "downloads": 4637,
         "stars": 35,
         "age_days": 165,
         "releases": 21,
@@ -5813,7 +5813,7 @@
       "genre": "RPG",
       "wiki": "Legend of Legaia",
       "quality_signals": {
-        "downloads": 2103,
+        "downloads": 2118,
         "stars": 27,
         "age_days": 150,
         "releases": 7,
@@ -5878,9 +5878,9 @@
       "genre": "Acción/Sigilo",
       "wiki": "Syphon Filter 2",
       "quality_signals": {
-        "downloads": 3017,
+        "downloads": 3023,
         "stars": 54,
-        "age_days": 131,
+        "age_days": 132,
         "releases": 5,
         "contributors": 1,
         "ai": true,
@@ -5942,9 +5942,9 @@
       "genre": "Beat 'em up",
       "wiki": "Jackie Chan Stuntmaster",
       "quality_signals": {
-        "downloads": 9481,
+        "downloads": 9494,
         "stars": 83,
-        "age_days": 260,
+        "age_days": 261,
         "releases": 4,
         "contributors": 2,
         "ai": false,
@@ -6006,7 +6006,7 @@
       "genre": "Plataformas",
       "wiki": "Mega Man X6",
       "quality_signals": {
-        "downloads": 9544,
+        "downloads": 9581,
         "stars": 92,
         "age_days": 194,
         "releases": 32,
@@ -6069,9 +6069,9 @@
       "genre": "Carreras",
       "wiki": "Wipeout (video game)",
       "quality_signals": {
-        "downloads": 26177,
+        "downloads": 26189,
         "stars": 1001,
-        "age_days": 1256,
+        "age_days": 1257,
         "releases": 13,
         "contributors": 1,
         "ai": false,
@@ -6132,9 +6132,9 @@
       "genre": "Carreras",
       "wiki": "Project Gotham Racing 4",
       "quality_signals": {
-        "downloads": 17130,
+        "downloads": 17166,
         "stars": 298,
-        "age_days": 145,
+        "age_days": 146,
         "releases": 9,
         "contributors": 1,
         "ai": false,
@@ -6196,9 +6196,9 @@
       "genre": "RPG",
       "wiki": "Eternal Sonata",
       "quality_signals": {
-        "downloads": 24528,
-        "stars": 250,
-        "age_days": 193,
+        "downloads": 24590,
+        "stars": 251,
+        "age_days": 194,
         "releases": 23,
         "contributors": 3,
         "ai": true,
@@ -6259,9 +6259,9 @@
       "genre": "Puzzle/Plataformas",
       "wiki": "Exit (video game)",
       "quality_signals": {
-        "downloads": 1954,
+        "downloads": 1959,
         "stars": 16,
-        "age_days": 163,
+        "age_days": 164,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -6322,9 +6322,9 @@
       "genre": "Puzzle/Plataformas",
       "wiki": "Exit (video game)",
       "quality_signals": {
-        "downloads": 1954,
+        "downloads": 1959,
         "stars": 16,
-        "age_days": 163,
+        "age_days": 164,
         "releases": 1,
         "contributors": 5,
         "ai": false,
@@ -6384,9 +6384,9 @@
       "wiki": "Destroy All Humans! Path of the Furon",
       "rolling_tag": "new",
       "quality_signals": {
-        "downloads": 3766,
+        "downloads": 3778,
         "stars": 59,
-        "age_days": 265,
+        "age_days": 266,
         "releases": 5,
         "contributors": 2,
         "ai": false,
@@ -6445,9 +6445,9 @@
       "genre": "Ritmo",
       "wiki": "Guitar Hero: Warriors of Rock",
       "quality_signals": {
-        "downloads": 5928,
+        "downloads": 5936,
         "stars": 58,
-        "age_days": 288,
+        "age_days": 289,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -6506,9 +6506,9 @@
       "genre": "Survival horror",
       "wiki": "Silent Hill: Downpour",
       "quality_signals": {
-        "downloads": 24598,
+        "downloads": 24644,
         "stars": 383,
-        "age_days": 179,
+        "age_days": 180,
         "releases": 10,
         "contributors": 1,
         "ai": true,
@@ -6570,7 +6570,7 @@
       "wiki": "Naughty Bear: Panic in Paradise",
       "rolling_tag": "release",
       "quality_signals": {
-        "downloads": 1566,
+        "downloads": 1575,
         "stars": 9,
         "age_days": 181,
         "releases": 2,
@@ -6760,7 +6760,7 @@
       "genre": "Lucha libre",
       "wiki": "Virtual Pro Wrestling 2: Ōdō Keishō",
       "quality_signals": {
-        "downloads": 2682,
+        "downloads": 2688,
         "stars": 14,
         "age_days": 151,
         "releases": 5,
@@ -6822,7 +6822,7 @@
       "genre": "RPG",
       "wiki": "Paper Mario (video game)",
       "quality_signals": {
-        "downloads": 11831,
+        "downloads": 11836,
         "stars": 299,
         "age_days": 206,
         "releases": 2,
@@ -6887,9 +6887,9 @@
       "genre": "Plataformas",
       "wiki": "Mischief Makers",
       "quality_signals": {
-        "downloads": 8928,
+        "downloads": 8932,
         "stars": 111,
-        "age_days": 159,
+        "age_days": 160,
         "releases": 19,
         "contributors": 1,
         "ai": false,
@@ -6952,8 +6952,8 @@
       "genre": "RPG",
       "wiki": "Pokémon Emerald",
       "quality_signals": {
-        "downloads": 16690,
-        "stars": 70,
+        "downloads": 16825,
+        "stars": 71,
         "age_days": 176,
         "releases": 17,
         "contributors": 2,
@@ -7015,7 +7015,7 @@
       "genre": "RPG",
       "wiki": "Pokémon FireRed and LeafGreen",
       "quality_signals": {
-        "downloads": 11257,
+        "downloads": 11285,
         "stars": 44,
         "age_days": 176,
         "releases": 9,
@@ -7078,7 +7078,7 @@
       "genre": "RPG",
       "wiki": "Pokémon FireRed and LeafGreen",
       "quality_signals": {
-        "downloads": 11257,
+        "downloads": 11285,
         "stars": 44,
         "age_days": 176,
         "releases": 9,
@@ -7141,7 +7141,7 @@
       "genre": "RPG",
       "wiki": "Pokémon Ruby and Sapphire",
       "quality_signals": {
-        "downloads": 8131,
+        "downloads": 8152,
         "stars": 32,
         "age_days": 176,
         "releases": 12,
@@ -7204,7 +7204,7 @@
       "genre": "RPG",
       "wiki": "Pokémon Ruby and Sapphire",
       "quality_signals": {
-        "downloads": 8131,
+        "downloads": 8152,
         "stars": 32,
         "age_days": 176,
         "releases": 12,
@@ -7270,7 +7270,7 @@
       "genre": "Simulación social",
       "wiki": "Animal Crossing (video game)",
       "quality_signals": {
-        "downloads": 47020,
+        "downloads": 47104,
         "stars": 1642,
         "age_days": 281,
         "releases": 10,
@@ -7333,7 +7333,7 @@
       "genre": "Party",
       "wiki": "Mario Party 4",
       "quality_signals": {
-        "downloads": 11710,
+        "downloads": 11719,
         "stars": 896,
         "age_days": 1121,
         "releases": 6,
@@ -7399,8 +7399,8 @@
       "wiki": "Fatal Frame (video game)",
       "rolling_tag": "nightly",
       "quality_signals": {
-        "downloads": 1187,
-        "stars": 169,
+        "downloads": 1226,
+        "stars": 170,
         "age_days": 407,
         "releases": 6,
         "contributors": 5,
@@ -7462,7 +7462,7 @@
       "genre": "Plataformas",
       "wiki": "Jak and Daxter: The Precursor Legacy",
       "quality_signals": {
-        "downloads": 536044,
+        "downloads": 536463,
         "stars": 276,
         "age_days": 1587,
         "releases": 92,
@@ -7525,9 +7525,9 @@
       "genre": "Shooter en primera persona",
       "wiki": "GoldenEye 007 (1997 video game)",
       "quality_signals": {
-        "downloads": 49551,
-        "stars": 944,
-        "age_days": 186,
+        "downloads": 49568,
+        "stars": 945,
+        "age_days": 187,
         "releases": 7,
         "contributors": 1,
         "ai": true,
@@ -7654,8 +7654,8 @@
       "genre": "Lucha",
       "wiki": "Super Smash Bros. (video game)",
       "quality_signals": {
-        "downloads": 82633,
-        "stars": 553,
+        "downloads": 82705,
+        "stars": 554,
         "age_days": 255,
         "releases": 33,
         "contributors": 5,
@@ -7720,9 +7720,9 @@
       "genre": "Lucha",
       "wiki": "Street Fighter EX2",
       "quality_signals": {
-        "downloads": 4160,
+        "downloads": 4166,
         "stars": 34,
-        "age_days": 108,
+        "age_days": 109,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -7785,7 +7785,7 @@
       "genre": "Carreras",
       "wiki": "Mario Kart: Super Circuit",
       "quality_signals": {
-        "downloads": 16038,
+        "downloads": 16083,
         "stars": 94,
         "age_days": 138,
         "releases": 24,
@@ -7849,9 +7849,9 @@
       "genre": "Estrategia en tiempo real",
       "wiki": "Pikmin (video game)",
       "quality_signals": {
-        "downloads": 47839,
+        "downloads": 47930,
         "stars": 342,
-        "age_days": 103,
+        "age_days": 104,
         "releases": 34,
         "contributors": 5,
         "ai": false,
@@ -7978,7 +7978,7 @@
       "genre": "Carreras",
       "wiki": "Crash Team Racing",
       "quality_signals": {
-        "downloads": 8055,
+        "downloads": 8068,
         "stars": 233,
         "age_days": 177,
         "releases": 8,
@@ -8043,9 +8043,9 @@
       "genre": "Carreras",
       "wiki": "Road Rash 64",
       "quality_signals": {
-        "downloads": 12620,
+        "downloads": 12642,
         "stars": 113,
-        "age_days": 99,
+        "age_days": 100,
         "releases": 17,
         "contributors": 4,
         "ai": false,
@@ -8294,8 +8294,8 @@
       "genre": "Acción-aventura",
       "wiki": "The Legend of Zelda: Ocarina of Time 3D",
       "quality_signals": {
-        "downloads": 80104,
-        "stars": 796,
+        "downloads": 80229,
+        "stars": 795,
         "age_days": 99,
         "releases": 15,
         "contributors": 1,
@@ -8359,8 +8359,8 @@
       "genre": "Fotografía sobre raíles",
       "wiki": "Pokémon Snap",
       "quality_signals": {
-        "downloads": 22749,
-        "stars": 150,
+        "downloads": 22791,
+        "stars": 151,
         "age_days": 101,
         "releases": 20,
         "contributors": 1,
@@ -8429,9 +8429,9 @@
       "wiki": "Perfect Dark",
       "box_art": null,
       "quality_signals": {
-        "downloads": 82963,
-        "stars": 247,
-        "age_days": 105,
+        "downloads": 83195,
+        "stars": 248,
+        "age_days": 106,
         "releases": 29,
         "contributors": 5,
         "ai": false,
@@ -8494,9 +8494,9 @@
       "genre": "Lucha",
       "wiki": "Super Smash Bros. Melee",
       "quality_signals": {
-        "downloads": 71658,
+        "downloads": 71800,
         "stars": 631,
-        "age_days": 92,
+        "age_days": 93,
         "releases": 20,
         "contributors": 5,
         "ai": false,
@@ -8564,9 +8564,9 @@
       "genre": "Deportes",
       "wiki": "Super Mario Strikers",
       "quality_signals": {
-        "downloads": 41715,
+        "downloads": 41797,
         "stars": 450,
-        "age_days": 96,
+        "age_days": 97,
         "releases": 10,
         "contributors": 3,
         "ai": false,
@@ -8629,9 +8629,9 @@
       "genre": "Carreras",
       "wiki": "AeroGauge",
       "quality_signals": {
-        "downloads": 8338,
+        "downloads": 8367,
         "stars": 52,
-        "age_days": 157,
+        "age_days": 158,
         "releases": 10,
         "contributors": 3,
         "ai": true,
@@ -8700,7 +8700,7 @@
       "genre": "Ritmo",
       "wiki": "Space Channel 5",
       "quality_signals": {
-        "downloads": 1174,
+        "downloads": 1181,
         "stars": 30,
         "age_days": 94,
         "releases": 2,
@@ -8764,7 +8764,7 @@
       "genre": "Acción-aventura",
       "wiki": "Spider-Man (2000 video game)",
       "quality_signals": {
-        "downloads": 6248,
+        "downloads": 6271,
         "stars": 74,
         "age_days": 109,
         "releases": 7,
@@ -8828,7 +8828,7 @@
       "genre": "Acción-aventura",
       "wiki": "Spider-Man 2: Enter Electro",
       "quality_signals": {
-        "downloads": 6248,
+        "downloads": 6271,
         "stars": 74,
         "age_days": 109,
         "releases": 7,
@@ -8893,9 +8893,9 @@
       "genre": "RPG",
       "wiki": "Lost Odyssey",
       "quality_signals": {
-        "downloads": 198656,
-        "stars": 1108,
-        "age_days": 101,
+        "downloads": 199244,
+        "stars": 1111,
+        "age_days": 102,
         "releases": 72,
         "contributors": 5,
         "ai": false,
@@ -8955,7 +8955,7 @@
       "genre": "Carreras",
       "wiki": "Wave Race 64",
       "quality_signals": {
-        "downloads": 8427,
+        "downloads": 8435,
         "stars": 150,
         "age_days": 90,
         "releases": 1,
@@ -9023,9 +9023,9 @@
       "genre": "RPG",
       "wiki": "Paper Mario (video game)",
       "quality_signals": {
-        "downloads": 58926,
+        "downloads": 58987,
         "stars": 596,
-        "age_days": 283,
+        "age_days": 284,
         "releases": 4,
         "contributors": 5,
         "ai": false,
@@ -9086,7 +9086,7 @@
       "genre": "Carreras",
       "wiki": "Beetle Adventure Racing!",
       "quality_signals": {
-        "downloads": 5023,
+        "downloads": 5032,
         "stars": 83,
         "age_days": 100,
         "releases": 6,
@@ -9151,7 +9151,7 @@
       "genre": "Disparos en primera persona",
       "wiki": "GoldenEye 007 (1997 video game)",
       "quality_signals": {
-        "downloads": 17854,
+        "downloads": 17914,
         "stars": 362,
         "age_days": 107,
         "releases": 8,
@@ -9216,7 +9216,7 @@
       "genre": "Simulación",
       "wiki": "Pilotwings 64",
       "quality_signals": {
-        "downloads": 5504,
+        "downloads": 5508,
         "stars": 84,
         "age_days": 92,
         "releases": 2,
@@ -9279,7 +9279,7 @@
       "genre": "Survival horror",
       "wiki": "Deadly Premonition",
       "quality_signals": {
-        "downloads": 5990,
+        "downloads": 5998,
         "stars": 202,
         "age_days": 184,
         "releases": 35,
@@ -9340,8 +9340,8 @@
       "genre": "Action RPG",
       "wiki": "Fable II",
       "quality_signals": {
-        "downloads": 45404,
-        "stars": 765,
+        "downloads": 45487,
+        "stars": 766,
         "age_days": 107,
         "releases": 12,
         "contributors": 5,
@@ -9402,9 +9402,9 @@
       "genre": "Carreras",
       "wiki": "Need for Speed: Most Wanted (2005 video game)",
       "quality_signals": {
-        "downloads": 12742,
-        "stars": 270,
-        "age_days": 96,
+        "downloads": 12801,
+        "stars": 271,
+        "age_days": 97,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -9466,9 +9466,9 @@
       "genre": "Acción-aventura",
       "wiki": "Dead Rising 2: Case Zero",
       "quality_signals": {
-        "downloads": 7921,
+        "downloads": 7947,
         "stars": 125,
-        "age_days": 133,
+        "age_days": 134,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -9529,9 +9529,9 @@
       "genre": "Acción-aventura",
       "wiki": "Dead Rising 2: Case West",
       "quality_signals": {
-        "downloads": 6643,
+        "downloads": 6657,
         "stars": 122,
-        "age_days": 121,
+        "age_days": 122,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -9595,7 +9595,7 @@
       "genre": "Deportes",
       "wiki": "Tony Hawk's Project 8",
       "quality_signals": {
-        "downloads": 5579,
+        "downloads": 5599,
         "stars": 69,
         "age_days": 120,
         "releases": 8,
@@ -9658,7 +9658,7 @@
       "genre": "Disparos en primera persona",
       "wiki": "The Darkness (video game)",
       "quality_signals": {
-        "downloads": 22616,
+        "downloads": 22668,
         "stars": 461,
         "age_days": 91,
         "releases": 11,
@@ -9721,9 +9721,9 @@
       "genre": "Carreras",
       "wiki": "Hydro Thunder Hurricane",
       "quality_signals": {
-        "downloads": 2497,
+        "downloads": 2504,
         "stars": 37,
-        "age_days": 104,
+        "age_days": 105,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -9786,9 +9786,9 @@
       "genre": "Carreras",
       "wiki": "Sonic Free Riders",
       "quality_signals": {
-        "downloads": 37614,
+        "downloads": 37790,
         "stars": 140,
-        "age_days": 84,
+        "age_days": 85,
         "releases": 100,
         "contributors": 3,
         "ai": true,
@@ -9847,9 +9847,9 @@
       "genre": "Estrategia",
       "wiki": "Pokémon Stadium",
       "quality_signals": {
-        "downloads": 12884,
+        "downloads": 12889,
         "stars": 118,
-        "age_days": 225,
+        "age_days": 226,
         "releases": 9,
         "contributors": 1,
         "ai": true,
@@ -9915,7 +9915,7 @@
       "genre": "RPG táctico",
       "wiki": "Ogre Battle 64: Person of Lordly Caliber",
       "quality_signals": {
-        "downloads": 4583,
+        "downloads": 4592,
         "stars": 104,
         "age_days": 113,
         "releases": 15,
@@ -9980,9 +9980,9 @@
       "genre": "Carreras",
       "wiki": "Wave Race 64",
       "quality_signals": {
-        "downloads": 4655,
+        "downloads": 4661,
         "stars": 104,
-        "age_days": 102,
+        "age_days": 103,
         "releases": 17,
         "contributors": 3,
         "ai": true,
@@ -10045,7 +10045,7 @@
       "genre": "Acción-aventura",
       "wiki": "Body Harvest",
       "quality_signals": {
-        "downloads": 1623,
+        "downloads": 1628,
         "stars": 34,
         "age_days": 91,
         "releases": 1,
@@ -10110,9 +10110,9 @@
       "genre": "Action RPG",
       "wiki": "Hybrid Heaven",
       "quality_signals": {
-        "downloads": 625,
+        "downloads": 626,
         "stars": 19,
-        "age_days": 91,
+        "age_days": 92,
         "releases": 2,
         "contributors": 1,
         "ai": true,
@@ -10173,7 +10173,7 @@
       "genre": "Plataformas",
       "wiki": "Conker's Bad Fur Day",
       "quality_signals": {
-        "downloads": 1038,
+        "downloads": 1041,
         "stars": 42,
         "age_days": 118,
         "releases": 1,
@@ -10230,24 +10230,24 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "0.9.9",
-        "published_at": "2026-12-01T11:26:14Z"
+        "latest_tag": "0.9.10",
+        "published_at": "2026-12-16T14:46:57Z"
       },
       "year": 1996,
       "developer": "LucasArts",
       "genre": "Acción",
       "wiki": "Star Wars: Shadows of the Empire (video game)",
       "quality_signals": {
-        "downloads": 9989,
-        "stars": 80,
-        "age_days": 134,
-        "releases": 7,
+        "downloads": 10046,
+        "stars": 81,
+        "age_days": 135,
+        "releases": 8,
         "contributors": 2,
         "ai": false,
         "emu": false,
         "checked": "2026-12-16"
       },
-      "tier": "comunidad",
+      "tier": "curado",
       "box_art": null,
       "lb": {
         "id": 231,
@@ -10364,9 +10364,9 @@
       "genre": "Acción",
       "wiki": "Army Men: Sarge's Heroes",
       "quality_signals": {
-        "downloads": 917,
+        "downloads": 925,
         "stars": 8,
-        "age_days": 104,
+        "age_days": 105,
         "releases": 2,
         "contributors": 1,
         "ai": true,
@@ -10429,9 +10429,9 @@
       "genre": "Plataformas",
       "wiki": "Banjo-Tooie",
       "quality_signals": {
-        "downloads": 8006,
+        "downloads": 8069,
         "stars": 42,
-        "age_days": 91,
+        "age_days": 92,
         "releases": 4,
         "contributors": 5,
         "ai": false,
@@ -10494,9 +10494,9 @@
       "genre": "Plataformas",
       "wiki": "40 Winks (video game)",
       "quality_signals": {
-        "downloads": 189,
+        "downloads": 193,
         "stars": 3,
-        "age_days": 126,
+        "age_days": 127,
         "releases": 8,
         "contributors": 1,
         "ai": false,
@@ -10562,7 +10562,7 @@
       "quality_signals": {
         "downloads": 208,
         "stars": 1,
-        "age_days": 90,
+        "age_days": 91,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -10623,9 +10623,9 @@
       "genre": "Acción-aventura",
       "wiki": "The Legend of Zelda: The Minish Cap",
       "quality_signals": {
-        "downloads": 2461,
+        "downloads": 2468,
         "stars": 48,
-        "age_days": 204,
+        "age_days": 205,
         "releases": 15,
         "contributors": 1,
         "ai": true,
@@ -10686,7 +10686,7 @@
       "genre": "Acción-plataformas",
       "wiki": "Mega Man Zero (video game)",
       "quality_signals": {
-        "downloads": 4266,
+        "downloads": 4287,
         "stars": 29,
         "age_days": 154,
         "releases": 14,
@@ -10749,9 +10749,9 @@
       "genre": "Action RPG",
       "wiki": "Dragon Ball Z: Buu's Fury",
       "quality_signals": {
-        "downloads": 4640,
+        "downloads": 4651,
         "stars": 41,
-        "age_days": 135,
+        "age_days": 136,
         "releases": 12,
         "contributors": 1,
         "ai": false,
@@ -10818,7 +10818,7 @@
       "genre": "RPG",
       "wiki": "Valkyrie Profile",
       "quality_signals": {
-        "downloads": 7362,
+        "downloads": 7376,
         "stars": 152,
         "age_days": 107,
         "releases": 2,
@@ -10883,8 +10883,8 @@
       "genre": "Plataformas",
       "wiki": "Mega Man X4",
       "quality_signals": {
-        "downloads": 21034,
-        "stars": 152,
+        "downloads": 21179,
+        "stars": 153,
         "age_days": 163,
         "releases": 96,
         "contributors": 4,
@@ -10946,9 +10946,9 @@
       "genre": "Plataformas",
       "wiki": "Crash Bandicoot 2: Cortex Strikes Back",
       "quality_signals": {
-        "downloads": 8685,
+        "downloads": 8706,
         "stars": 110,
-        "age_days": 108,
+        "age_days": 109,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -11011,7 +11011,7 @@
       "genre": "RPG",
       "wiki": "Xenogears",
       "quality_signals": {
-        "downloads": 2390,
+        "downloads": 2400,
         "stars": 88,
         "age_days": 146,
         "releases": 22,
@@ -11139,8 +11139,8 @@
       "genre": "Lucha",
       "wiki": "Battle Arena Toshinden",
       "quality_signals": {
-        "downloads": 2110,
-        "stars": 24,
+        "downloads": 2130,
+        "stars": 25,
         "age_days": 99,
         "releases": 5,
         "contributors": 1,
@@ -11208,7 +11208,7 @@
       "genre": "Plataformas",
       "wiki": "Wild 9",
       "quality_signals": {
-        "downloads": 3623,
+        "downloads": 3640,
         "stars": 24,
         "age_days": 95,
         "releases": 14,
@@ -11336,7 +11336,7 @@
       "genre": "Puzle",
       "wiki": null,
       "quality_signals": {
-        "downloads": 735,
+        "downloads": 751,
         "stars": 8,
         "age_days": 162,
         "releases": 6,
@@ -11398,7 +11398,7 @@
       "quality_signals": {
         "downloads": 52,
         "stars": 1,
-        "age_days": 99,
+        "age_days": 100,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -11459,8 +11459,8 @@
       "genre": "Combate aéreo",
       "wiki": "Ace Combat 5: The Unsung War",
       "quality_signals": {
-        "downloads": 7073,
-        "stars": 169,
+        "downloads": 7089,
+        "stars": 170,
         "age_days": 91,
         "releases": 5,
         "contributors": 1,
@@ -11523,9 +11523,9 @@
       "genre": "Plataformas",
       "wiki": "Sly Cooper and the Thievius Raccoonus",
       "quality_signals": {
-        "downloads": 6549,
+        "downloads": 6569,
         "stars": 421,
-        "age_days": 1199,
+        "age_days": 1200,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -11586,7 +11586,7 @@
       "genre": "Plataformas",
       "wiki": "Super Mario 64 DS",
       "quality_signals": {
-        "downloads": 780,
+        "downloads": 782,
         "stars": 27,
         "age_days": 153,
         "releases": 5,
@@ -11649,9 +11649,9 @@
       "genre": "Party",
       "wiki": "Mario Party 6",
       "quality_signals": {
-        "downloads": 6411,
+        "downloads": 6450,
         "stars": 43,
-        "age_days": 151,
+        "age_days": 152,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -11714,9 +11714,9 @@
       "genre": "Action RPG",
       "wiki": "Monster Hunter Portable 3rd",
       "quality_signals": {
-        "downloads": 61111,
-        "stars": 657,
-        "age_days": 88,
+        "downloads": 61270,
+        "stars": 661,
+        "age_days": 89,
         "releases": 13,
         "contributors": 5,
         "ai": false,
@@ -11778,7 +11778,7 @@
       "genre": "Survival horror",
       "wiki": "Alone in the Dark (1992 video game)",
       "quality_signals": {
-        "downloads": 4561,
+        "downloads": 4566,
         "stars": 168,
         "age_days": 285,
         "releases": 17,
@@ -11840,9 +11840,9 @@
       "genre": "Action RPG",
       "wiki": "Dragon Ball Z: The Legacy of Goku",
       "quality_signals": {
-        "downloads": 704,
+        "downloads": 708,
         "stars": 14,
-        "age_days": 135,
+        "age_days": 136,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -11903,9 +11903,9 @@
       "genre": "Action RPG",
       "wiki": "Dragon Ball Z: The Legacy of Goku II",
       "quality_signals": {
-        "downloads": 2706,
+        "downloads": 2716,
         "stars": 21,
-        "age_days": 135,
+        "age_days": 136,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -11966,9 +11966,9 @@
       "genre": "Lucha",
       "wiki": "Samurai Shodown: Warriors Rage",
       "quality_signals": {
-        "downloads": 650,
+        "downloads": 653,
         "stars": 10,
-        "age_days": 98,
+        "age_days": 99,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -12031,7 +12031,7 @@
       "genre": "Lucha",
       "wiki": "Bloody Roar (video game)",
       "quality_signals": {
-        "downloads": 539,
+        "downloads": 540,
         "stars": 5,
         "age_days": 100,
         "releases": 1,
@@ -12094,9 +12094,9 @@
       "genre": "Matamarcianos",
       "wiki": null,
       "quality_signals": {
-        "downloads": 364,
+        "downloads": 366,
         "stars": 3,
-        "age_days": 100,
+        "age_days": 101,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -12148,9 +12148,9 @@
       "genre": "Lucha",
       "wiki": "Real Bout Fatal Fury Special: Dominated Mind",
       "quality_signals": {
-        "downloads": 183,
+        "downloads": 185,
         "stars": 0,
-        "age_days": 98,
+        "age_days": 99,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -12211,7 +12211,7 @@
       "genre": "Hack and slash",
       "wiki": "Rising Zan: The Samurai Gunman",
       "quality_signals": {
-        "downloads": 353,
+        "downloads": 355,
         "stars": 1,
         "age_days": 100,
         "releases": 1,
@@ -12274,7 +12274,7 @@
       "genre": "Matamarcianos",
       "wiki": "RayStorm",
       "quality_signals": {
-        "downloads": 363,
+        "downloads": 365,
         "stars": 1,
         "age_days": 100,
         "releases": 1,
@@ -12337,9 +12337,9 @@
       "genre": "Lucha",
       "wiki": "Tekken 3",
       "quality_signals": {
-        "downloads": 7241,
-        "stars": 96,
-        "age_days": 93,
+        "downloads": 7265,
+        "stars": 97,
+        "age_days": 94,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -12400,7 +12400,7 @@
       "genre": "Plataformas",
       "wiki": "Spyro: Year of the Dragon",
       "quality_signals": {
-        "downloads": 422,
+        "downloads": 425,
         "stars": 3,
         "age_days": 136,
         "releases": 4,
@@ -12465,8 +12465,8 @@
       "genre": "Plataformas",
       "wiki": "Toy Story 2: Buzz Lightyear to the Rescue",
       "quality_signals": {
-        "downloads": 2056,
-        "stars": 30,
+        "downloads": 2061,
+        "stars": 31,
         "age_days": 139,
         "releases": 7,
         "contributors": 2,
@@ -12528,7 +12528,7 @@
       "genre": "Plataformas",
       "wiki": "Robox",
       "quality_signals": {
-        "downloads": 128,
+        "downloads": 129,
         "stars": 3,
         "age_days": 143,
         "releases": 9,
@@ -12590,9 +12590,9 @@
       "genre": "Lucha",
       "wiki": "Dragon Ball Z: Budokai HD Collection",
       "quality_signals": {
-        "downloads": 39922,
+        "downloads": 39985,
         "stars": 262,
-        "age_days": 119,
+        "age_days": 120,
         "releases": 55,
         "contributors": 1,
         "ai": false,
@@ -12653,9 +12653,9 @@
       "genre": "Deportes",
       "wiki": "NBA Jam: On Fire Edition",
       "quality_signals": {
-        "downloads": 6951,
-        "stars": 85,
-        "age_days": 88,
+        "downloads": 6982,
+        "stars": 84,
+        "age_days": 89,
         "releases": 4,
         "contributors": 2,
         "ai": false,
@@ -12717,9 +12717,9 @@
       "genre": "Disparos en primera persona",
       "wiki": "The Darkness (video game)",
       "quality_signals": {
-        "downloads": 4609,
-        "stars": 170,
-        "age_days": 77,
+        "downloads": 4616,
+        "stars": 173,
+        "age_days": 78,
         "releases": 11,
         "contributors": 2,
         "ai": false,
@@ -12777,9 +12777,9 @@
       "genre": "Plataformas",
       "wiki": "Crash of the Titans",
       "quality_signals": {
-        "downloads": 48688,
+        "downloads": 48778,
         "stars": 88,
-        "age_days": 78,
+        "age_days": 79,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -12830,17 +12830,17 @@
       },
       "cached": {
         "platforms": [],
-        "latest_tag": "v0.9.9",
-        "published_at": "2026-12-13T16:32:40Z"
+        "latest_tag": "v0.9.10",
+        "published_at": "2026-12-15T17:32:36Z"
       },
       "year": 2009,
       "developer": "Infinity Ward",
       "genre": "Disparos en primera persona",
       "wiki": "Call of Duty: Modern Warfare 2",
       "quality_signals": {
-        "downloads": 19195,
-        "stars": 243,
-        "age_days": 80,
+        "downloads": 19341,
+        "stars": 245,
+        "age_days": 81,
         "releases": 34,
         "contributors": 1,
         "ai": false,
@@ -12901,9 +12901,9 @@
       "genre": "Lucha libre",
       "wiki": "WWE SmackDown vs. Raw 2011",
       "quality_signals": {
-        "downloads": 3617,
+        "downloads": 3622,
         "stars": 23,
-        "age_days": 78,
+        "age_days": 79,
         "releases": 6,
         "contributors": 1,
         "ai": false,
@@ -12955,18 +12955,18 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v2.2.7.1",
-        "published_at": "2026-12-08T05:12:30Z"
+        "latest_tag": "v2.2.8",
+        "published_at": "2026-12-16T14:32:53Z"
       },
       "year": 2010,
       "developer": "Yuke's",
       "genre": "Lucha libre",
       "wiki": "WWE SmackDown vs. Raw 2011",
       "quality_signals": {
-        "downloads": 177756,
+        "downloads": 178509,
         "stars": 214,
-        "age_days": 78,
-        "releases": 38,
+        "age_days": 79,
+        "releases": 39,
         "contributors": 2,
         "ai": true,
         "emu": false,
@@ -13025,8 +13025,8 @@
       "genre": "Disparos en primera persona",
       "wiki": "Call of Duty 3",
       "quality_signals": {
-        "downloads": 2959,
-        "stars": 62,
+        "downloads": 3032,
+        "stars": 67,
         "age_days": 81,
         "releases": 6,
         "contributors": 1,
@@ -13088,9 +13088,9 @@
       "genre": "Deportes",
       "wiki": "3 on 3 NHL Arcade",
       "quality_signals": {
-        "downloads": 685,
+        "downloads": 687,
         "stars": 15,
-        "age_days": 77,
+        "age_days": 78,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -13154,7 +13154,7 @@
       "quality_signals": {
         "downloads": 25,
         "stars": 1,
-        "age_days": 77,
+        "age_days": 78,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -13217,7 +13217,7 @@
       "genre": "Plataformas",
       "wiki": "Conker's Bad Fur Day",
       "quality_signals": {
-        "downloads": 24093,
+        "downloads": 24119,
         "stars": 361,
         "age_days": 81,
         "releases": 8,
@@ -13282,9 +13282,9 @@
       "genre": "Carreras",
       "wiki": "Snowboard Kids",
       "quality_signals": {
-        "downloads": 348,
+        "downloads": 351,
         "stars": 5,
-        "age_days": 83,
+        "age_days": 84,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -13351,9 +13351,9 @@
       "genre": "RPG",
       "wiki": "Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team",
       "quality_signals": {
-        "downloads": 639,
+        "downloads": 648,
         "stars": 21,
-        "age_days": 85,
+        "age_days": 86,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -13416,7 +13416,7 @@
       "genre": "Juego de cartas",
       "wiki": "Yu-Gi-Oh! Forbidden Memories",
       "quality_signals": {
-        "downloads": 73050,
+        "downloads": 73260,
         "stars": 365,
         "age_days": 85,
         "releases": 15,
@@ -13478,7 +13478,7 @@
       "genre": "Lucha",
       "wiki": "Street Fighter EX",
       "quality_signals": {
-        "downloads": 4744,
+        "downloads": 4767,
         "stars": 55,
         "age_days": 117,
         "releases": 7,
@@ -13541,9 +13541,9 @@
       "genre": "Lucha",
       "wiki": "Dragon Ball GT: Final Bout",
       "quality_signals": {
-        "downloads": 1178,
+        "downloads": 1185,
         "stars": 36,
-        "age_days": 119,
+        "age_days": 120,
         "releases": 4,
         "contributors": 1,
         "ai": false,
@@ -13607,9 +13607,9 @@
       "genre": "Carreras",
       "wiki": "R4: Ridge Racer Type 4",
       "quality_signals": {
-        "downloads": 2395,
+        "downloads": 2409,
         "stars": 48,
-        "age_days": 80,
+        "age_days": 81,
         "releases": 3,
         "contributors": 4,
         "ai": false,
@@ -13732,9 +13732,9 @@
       "genre": "Action RPG",
       "wiki": "Dark Chronicle",
       "quality_signals": {
-        "downloads": 1364,
+        "downloads": 1366,
         "stars": 45,
-        "age_days": 176,
+        "age_days": 177,
         "releases": 6,
         "contributors": 1,
         "ai": false,
@@ -13795,7 +13795,7 @@
       "genre": "Acción-aventura",
       "wiki": "Grand Theft Auto: Liberty City Stories",
       "quality_signals": {
-        "downloads": 16415,
+        "downloads": 16451,
         "stars": 325,
         "age_days": 82,
         "releases": 8,
@@ -13860,7 +13860,7 @@
       "quality_signals": {
         "downloads": 385,
         "stars": 11,
-        "age_days": 81,
+        "age_days": 82,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -13922,7 +13922,7 @@
       "genre": "Disparos en primera persona",
       "wiki": "Serious Sam: Next Encounter",
       "quality_signals": {
-        "downloads": 698,
+        "downloads": 700,
         "stars": 33,
         "age_days": 79,
         "releases": 2,
@@ -13984,9 +13984,9 @@
       "genre": "Plataformas",
       "wiki": "Super Mario Sunshine",
       "quality_signals": {
-        "downloads": 379429,
+        "downloads": 380428,
         "stars": 673,
-        "age_days": 79,
+        "age_days": 80,
         "releases": 87,
         "contributors": 5,
         "ai": false,
@@ -14049,7 +14049,7 @@
       "genre": "Party",
       "wiki": "Wii Party",
       "quality_signals": {
-        "downloads": 3081,
+        "downloads": 3105,
         "stars": 37,
         "age_days": 87,
         "releases": 31,
@@ -14112,7 +14112,7 @@
       "genre": "Acción-aventura",
       "wiki": "Buffy the Vampire Slayer: Chaos Bleeds",
       "quality_signals": {
-        "downloads": 3949,
+        "downloads": 3957,
         "stars": 56,
         "age_days": 81,
         "releases": 9,
@@ -14174,7 +14174,7 @@
       "quality_signals": {
         "downloads": 0,
         "stars": 8,
-        "age_days": 77,
+        "age_days": 78,
         "releases": 0,
         "contributors": 0,
         "ai": true,
@@ -14236,9 +14236,9 @@
       "genre": "Deportes",
       "wiki": "Dead or Alive Xtreme Beach Volleyball",
       "quality_signals": {
-        "downloads": 18153,
+        "downloads": 18195,
         "stars": 292,
-        "age_days": 121,
+        "age_days": 122,
         "releases": 22,
         "contributors": 5,
         "ai": false,
@@ -14366,8 +14366,8 @@
       "box_art": null,
       "exception": "Excepción a la regla de generaciones: reimplementación de Pokémon Gen 1 en Lua querida por la comunidad (476k descargas), con widescreen, mods y co-op; trabajada hasta el extremo.",
       "quality_signals": {
-        "downloads": 551761,
-        "stars": 4281,
+        "downloads": 553920,
+        "stars": 4286,
         "age_days": 151,
         "releases": 100,
         "contributors": 5,
@@ -14431,8 +14431,8 @@
       "wiki": "Time Crisis (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36203,
-        "stars": 339,
+        "downloads": 36726,
+        "stars": 342,
         "age_days": 84,
         "releases": 26,
         "contributors": 3,
@@ -14496,8 +14496,8 @@
       "wiki": "Rave Racer",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36203,
-        "stars": 339,
+        "downloads": 36726,
+        "stars": 342,
         "age_days": 84,
         "releases": 26,
         "contributors": 3,
@@ -14561,8 +14561,8 @@
       "wiki": "Tokyo Wars",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36203,
-        "stars": 339,
+        "downloads": 36726,
+        "stars": 342,
         "age_days": 84,
         "releases": 26,
         "contributors": 3,
@@ -14626,8 +14626,8 @@
       "wiki": "Dirt Dash",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36203,
-        "stars": 339,
+        "downloads": 36726,
+        "stars": 342,
         "age_days": 84,
         "releases": 26,
         "contributors": 3,
@@ -14689,8 +14689,8 @@
       "wiki": "Prop Cycle",
       "box_art": null,
       "quality_signals": {
-        "downloads": 36203,
-        "stars": 339,
+        "downloads": 36726,
+        "stars": 342,
         "age_days": 84,
         "releases": 26,
         "contributors": 3,
@@ -14757,9 +14757,9 @@
       "wiki": "Bloodborne",
       "box_art": null,
       "quality_signals": {
-        "downloads": 81499,
-        "stars": 4308,
-        "age_days": 75,
+        "downloads": 81656,
+        "stars": 4307,
+        "age_days": 76,
         "releases": 14,
         "contributors": 1,
         "ai": false,
@@ -14832,9 +14832,9 @@
       "wiki": "Dragon Quest VIII",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8417,
+        "downloads": 8457,
         "stars": 157,
-        "age_days": 83,
+        "age_days": 84,
         "releases": 17,
         "contributors": 3,
         "ai": false,
@@ -14901,9 +14901,9 @@
       "wiki": "The Legend of Zelda: The Wind Waker HD",
       "box_art": null,
       "quality_signals": {
-        "downloads": 190354,
-        "stars": 2018,
-        "age_days": 75,
+        "downloads": 191480,
+        "stars": 2019,
+        "age_days": 76,
         "releases": 27,
         "contributors": 5,
         "ai": false,
@@ -14972,12 +14972,13 @@
       },
       "cached": {
         "platforms": [
+          "linux-aarch64",
           "linux-x86_64",
           "macos-aarch64",
           "windows-x86_64"
         ],
-        "latest_tag": "test-1022-quad-gate2",
-        "published_at": "2026-12-15T20:09:29Z"
+        "latest_tag": "v0.6.3",
+        "published_at": "2026-12-12T01:59:49Z"
       },
       "year": 2019,
       "developer": "Grezzo / Nintendo EPD",
@@ -14985,10 +14986,10 @@
       "wiki": "The Legend of Zelda: Link's Awakening (2019 video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 81248,
-        "stars": 2726,
+        "downloads": 81309,
+        "stars": 2727,
         "age_days": 68,
-        "releases": 26,
+        "releases": 18,
         "contributors": 5,
         "ai": true,
         "emu": false,
@@ -15050,9 +15051,9 @@
       "wiki": "Bayonetta 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 31970,
-        "stars": 677,
-        "age_days": 59,
+        "downloads": 32188,
+        "stars": 679,
+        "age_days": 60,
         "releases": 26,
         "contributors": 1,
         "ai": false,
@@ -15116,7 +15117,7 @@
       "wiki": "Knack II",
       "box_art": null,
       "quality_signals": {
-        "downloads": 6722,
+        "downloads": 6752,
         "stars": 84,
         "age_days": 59,
         "releases": 29,
@@ -15176,8 +15177,8 @@
       "wiki": "GoldenEye 007 (1997 video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 14496,
-        "stars": 138,
+        "downloads": 14587,
+        "stars": 140,
         "age_days": 69,
         "releases": 25,
         "contributors": 3,
@@ -15239,10 +15240,10 @@
       "wiki": "Resident Evil – Code: Veronica",
       "box_art": null,
       "quality_signals": {
-        "downloads": 44561,
+        "downloads": 44780,
         "stars": 255,
-        "age_days": 63,
-        "releases": 75,
+        "age_days": 64,
+        "releases": 76,
         "contributors": 5,
         "ai": true,
         "emu": false,
@@ -15301,9 +15302,9 @@
       "wiki": "Dead or Alive 3",
       "box_art": null,
       "quality_signals": {
-        "downloads": 7161,
+        "downloads": 7176,
         "stars": 134,
-        "age_days": 162,
+        "age_days": 163,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -15364,9 +15365,9 @@
       "wiki": "Wario Land: Shake It!",
       "box_art": null,
       "quality_signals": {
-        "downloads": 5752,
+        "downloads": 5776,
         "stars": 112,
-        "age_days": 53,
+        "age_days": 54,
         "releases": 4,
         "contributors": 1,
         "ai": false,
@@ -15431,9 +15432,9 @@
       "wiki": "Drakengard 3",
       "box_art": null,
       "quality_signals": {
-        "downloads": 28846,
-        "stars": 420,
-        "age_days": 73,
+        "downloads": 29237,
+        "stars": 422,
+        "age_days": 74,
         "releases": 29,
         "contributors": 5,
         "ai": false,
@@ -15512,9 +15513,9 @@
       "wiki": "Metroid Dread",
       "box_art": null,
       "quality_signals": {
-        "downloads": 158492,
-        "stars": 537,
-        "age_days": 91,
+        "downloads": 159680,
+        "stars": 536,
+        "age_days": 92,
         "releases": 12,
         "contributors": 4,
         "ai": true,
@@ -15575,9 +15576,9 @@
       "wiki": "Uncharted: The Nathan Drake Collection",
       "box_art": null,
       "quality_signals": {
-        "downloads": 13445,
+        "downloads": 13491,
         "stars": 191,
-        "age_days": 60,
+        "age_days": 61,
         "releases": 10,
         "contributors": 5,
         "ai": true,
@@ -15638,8 +15639,8 @@
       "wiki": "Burnout 3: Takedown",
       "box_art": null,
       "quality_signals": {
-        "downloads": 77360,
-        "stars": 703,
+        "downloads": 77650,
+        "stars": 705,
         "age_days": 64,
         "releases": 6,
         "contributors": 5,
@@ -15700,7 +15701,7 @@
       "wiki": "Project Gotham Racing 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 15548,
+        "downloads": 15608,
         "stars": 145,
         "age_days": 59,
         "releases": 15,
@@ -15768,7 +15769,7 @@
           "windows-x86_64"
         ],
         "latest_tag": "nightly",
-        "published_at": "2026-12-16T01:39:03Z"
+        "published_at": "2026-12-16T16:06:25Z"
       },
       "year": 2017,
       "developer": "Nintendo EPD",
@@ -15776,8 +15777,8 @@
       "wiki": "The Legend of Zelda: Breath of the Wild",
       "box_art": null,
       "quality_signals": {
-        "downloads": 453830,
-        "stars": 5979,
+        "downloads": 456556,
+        "stars": 6013,
         "age_days": 60,
         "releases": 14,
         "contributors": 5,
@@ -15842,9 +15843,9 @@
       "wiki": "Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!",
       "box_art": null,
       "quality_signals": {
-        "downloads": 187545,
+        "downloads": 188064,
         "stars": 352,
-        "age_days": 60,
+        "age_days": 61,
         "releases": 23,
         "contributors": 2,
         "ai": false,
@@ -15905,8 +15906,8 @@
           "macos-aarch64",
           "windows-x86_64"
         ],
-        "latest_tag": "v0.7.24",
-        "published_at": "2026-12-15T07:43:21Z"
+        "latest_tag": "v0.8.0",
+        "published_at": "2026-12-16T04:54:51Z"
       },
       "year": 2019,
       "developer": "Nintendo EPD",
@@ -15914,10 +15915,10 @@
       "wiki": "Super Mario Maker 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 25879,
+        "downloads": 26171,
         "stars": 341,
-        "age_days": 57,
-        "releases": 45,
+        "age_days": 58,
+        "releases": 46,
         "contributors": 5,
         "ai": false,
         "emu": false,
@@ -15977,7 +15978,7 @@
       "wiki": "The Legend of Zelda: Breath of the Wild",
       "box_art": null,
       "quality_signals": {
-        "downloads": 14789,
+        "downloads": 14834,
         "stars": 413,
         "age_days": 53,
         "releases": 3,
@@ -16046,8 +16047,8 @@
       "wiki": "New Super Mario Bros. U",
       "box_art": null,
       "quality_signals": {
-        "downloads": 59344,
-        "stars": 224,
+        "downloads": 60404,
+        "stars": 225,
         "age_days": 68,
         "releases": 34,
         "contributors": 5,
@@ -16109,9 +16110,9 @@
       "wiki": "Tekken Tag Tournament 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 14116,
+        "downloads": 14171,
         "stars": 182,
-        "age_days": 71,
+        "age_days": 72,
         "releases": 18,
         "contributors": 3,
         "ai": false,
@@ -16177,8 +16178,8 @@
       "wiki": "Forza Horizon",
       "box_art": null,
       "quality_signals": {
-        "downloads": 162082,
-        "stars": 1125,
+        "downloads": 162616,
+        "stars": 1127,
         "age_days": 112,
         "releases": 29,
         "contributors": 2,
@@ -16244,8 +16245,8 @@
       "wiki": "Need for Speed: Most Wanted (2005 video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 35779,
-        "stars": 765,
+        "downloads": 35897,
+        "stars": 767,
         "age_days": 71,
         "releases": 30,
         "contributors": 0,
@@ -16308,9 +16309,9 @@
       "wiki": "Crackdown (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 9494,
-        "stars": 173,
-        "age_days": 64,
+        "downloads": 9561,
+        "stars": 174,
+        "age_days": 65,
         "releases": 9,
         "contributors": 2,
         "ai": false,
@@ -16373,7 +16374,7 @@
       "wiki": "Geometry Wars: Retro Evolved 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 4563,
+        "downloads": 4580,
         "stars": 81,
         "age_days": 66,
         "releases": 12,
@@ -16439,7 +16440,7 @@
       "wiki": "Crash of the Titans",
       "box_art": null,
       "quality_signals": {
-        "downloads": 58597,
+        "downloads": 58830,
         "stars": 180,
         "age_days": 54,
         "releases": 9,
@@ -16502,9 +16503,9 @@
       "wiki": "Crash: Mind over Mutant",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8769,
-        "stars": 59,
-        "age_days": 76,
+        "downloads": 8817,
+        "stars": 60,
+        "age_days": 77,
         "releases": 9,
         "contributors": 3,
         "ai": true,
@@ -16554,8 +16555,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.4.19",
-        "published_at": "2026-12-15T19:58:42Z"
+        "latest_tag": "v0.4.21",
+        "published_at": "2026-12-16T05:57:45Z"
       },
       "year": 2008,
       "developer": "Epic Games",
@@ -16563,10 +16564,10 @@
       "wiki": "Gears of War 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 57708,
-        "stars": 219,
-        "age_days": 62,
-        "releases": 54,
+        "downloads": 58665,
+        "stars": 218,
+        "age_days": 63,
+        "releases": 56,
         "contributors": 3,
         "ai": false,
         "emu": false,
@@ -16626,7 +16627,7 @@
       "wiki": "WWE All Stars",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8024,
+        "downloads": 8035,
         "stars": 72,
         "age_days": 66,
         "releases": 10,
@@ -16689,7 +16690,7 @@
       "wiki": "WWE SmackDown vs. Raw 2007",
       "box_art": null,
       "quality_signals": {
-        "downloads": 5078,
+        "downloads": 5132,
         "stars": 35,
         "age_days": 56,
         "releases": 10,
@@ -16751,7 +16752,7 @@
       "wiki": "WWE SmackDown vs. Raw 2008",
       "box_art": null,
       "quality_signals": {
-        "downloads": 6242,
+        "downloads": 6269,
         "stars": 47,
         "age_days": 71,
         "releases": 26,
@@ -16813,7 +16814,7 @@
       "wiki": "WWE SmackDown vs. Raw 2009",
       "box_art": null,
       "quality_signals": {
-        "downloads": 6143,
+        "downloads": 6188,
         "stars": 43,
         "age_days": 69,
         "releases": 32,
@@ -16874,9 +16875,9 @@
       "wiki": "WWE SmackDown vs. Raw 2010",
       "box_art": null,
       "quality_signals": {
-        "downloads": 7200,
+        "downloads": 7223,
         "stars": 50,
-        "age_days": 67,
+        "age_days": 68,
         "releases": 28,
         "contributors": 1,
         "ai": false,
@@ -16937,9 +16938,9 @@
       "wiki": "Naruto: The Broken Bond",
       "box_art": null,
       "quality_signals": {
-        "downloads": 3920,
+        "downloads": 3924,
         "stars": 73,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 6,
         "contributors": 3,
         "ai": false,
@@ -16999,9 +17000,9 @@
       "wiki": "Dead or Alive Xtreme 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 11221,
+        "downloads": 11250,
         "stars": 106,
-        "age_days": 54,
+        "age_days": 55,
         "releases": 13,
         "contributors": 1,
         "ai": false,
@@ -17061,7 +17062,7 @@
       "wiki": "Pirates of the Caribbean: At World's End (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 1733,
+        "downloads": 1744,
         "stars": 44,
         "age_days": 65,
         "releases": 4,
@@ -17121,9 +17122,9 @@
       "wiki": "WWE 2K14",
       "box_art": null,
       "quality_signals": {
-        "downloads": 71113,
+        "downloads": 71511,
         "stars": 73,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 92,
         "contributors": 1,
         "ai": false,
@@ -17182,8 +17183,8 @@
       "wiki": "Black (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 54423,
-        "stars": 1064,
+        "downloads": 54669,
+        "stars": 1068,
         "age_days": 73,
         "releases": 3,
         "contributors": 2,
@@ -17244,9 +17245,9 @@
       "wiki": "Tom Clancy's Splinter Cell: Double Agent",
       "box_art": null,
       "quality_signals": {
-        "downloads": 2963,
-        "stars": 551,
-        "age_days": 79,
+        "downloads": 3006,
+        "stars": 554,
+        "age_days": 80,
         "releases": 4,
         "contributors": 2,
         "ai": false,
@@ -17306,9 +17307,9 @@
       "wiki": "From Russia with Love (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 5659,
-        "stars": 212,
-        "age_days": 76,
+        "downloads": 5686,
+        "stars": 213,
+        "age_days": 77,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -17373,9 +17374,9 @@
       "wiki": "Ninja Gaiden Black",
       "box_art": null,
       "quality_signals": {
-        "downloads": 79693,
-        "stars": 450,
-        "age_days": 61,
+        "downloads": 80494,
+        "stars": 453,
+        "age_days": 62,
         "releases": 100,
         "contributors": 5,
         "ai": false,
@@ -17437,7 +17438,7 @@
       "wiki": "Def Jam: Fight for NY",
       "box_art": null,
       "quality_signals": {
-        "downloads": 63143,
+        "downloads": 63384,
         "stars": 313,
         "age_days": 72,
         "releases": 55,
@@ -17503,8 +17504,8 @@
       "wiki": "The Lord of the Rings: The Two Towers (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8929,
-        "stars": 121,
+        "downloads": 8957,
+        "stars": 122,
         "age_days": 70,
         "releases": 23,
         "contributors": 5,
@@ -17565,9 +17566,9 @@
       "wiki": "Darkwatch",
       "box_art": null,
       "quality_signals": {
-        "downloads": 1799,
+        "downloads": 1804,
         "stars": 27,
-        "age_days": 56,
+        "age_days": 57,
         "releases": 10,
         "contributors": 1,
         "ai": false,
@@ -17628,9 +17629,9 @@
       "wiki": "Project Gotham Racing (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 12508,
-        "stars": 107,
-        "age_days": 54,
+        "downloads": 12540,
+        "stars": 108,
+        "age_days": 55,
         "releases": 10,
         "contributors": 1,
         "ai": false,
@@ -17692,7 +17693,7 @@
       "wiki": "Dead or Alive 3",
       "box_art": null,
       "quality_signals": {
-        "downloads": 7583,
+        "downloads": 7611,
         "stars": 77,
         "age_days": 70,
         "releases": 19,
@@ -17758,9 +17759,9 @@
       "wiki": "The Legend of Zelda: The Wind Waker",
       "box_art": null,
       "quality_signals": {
-        "downloads": 65884,
+        "downloads": 66299,
         "stars": 733,
-        "age_days": 78,
+        "age_days": 79,
         "releases": 12,
         "contributors": 5,
         "ai": true,
@@ -17821,9 +17822,9 @@
       "wiki": "Skies of Arcadia",
       "box_art": null,
       "quality_signals": {
-        "downloads": 19377,
+        "downloads": 19458,
         "stars": 218,
-        "age_days": 64,
+        "age_days": 65,
         "releases": 20,
         "contributors": 1,
         "ai": false,
@@ -17877,8 +17878,8 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v1.0.86",
-        "published_at": "2026-12-15T23:16:21Z"
+        "latest_tag": "v1.0.90",
+        "published_at": "2026-12-16T07:24:56Z"
       },
       "year": 2001,
       "developer": "HAL Laboratory",
@@ -17886,9 +17887,9 @@
       "wiki": "Super Smash Bros. Melee",
       "box_art": null,
       "quality_signals": {
-        "downloads": 23044,
+        "downloads": 22387,
         "stars": 240,
-        "age_days": 94,
+        "age_days": 95,
         "releases": 100,
         "contributors": 5,
         "ai": true,
@@ -17952,9 +17953,9 @@
       "wiki": "Super Paper Mario",
       "box_art": null,
       "quality_signals": {
-        "downloads": 14377,
-        "stars": 221,
-        "age_days": 59,
+        "downloads": 14403,
+        "stars": 222,
+        "age_days": 60,
         "releases": 9,
         "contributors": 3,
         "ai": false,
@@ -18017,8 +18018,8 @@
       "wiki": "Super Smash Bros. Brawl",
       "box_art": null,
       "quality_signals": {
-        "downloads": 19764,
-        "stars": 258,
+        "downloads": 19820,
+        "stars": 256,
         "age_days": 54,
         "releases": 7,
         "contributors": 1,
@@ -18087,7 +18088,7 @@
       "wiki": "Mario Strikers Charged",
       "box_art": null,
       "quality_signals": {
-        "downloads": 40188,
+        "downloads": 40297,
         "stars": 257,
         "age_days": 74,
         "releases": 35,
@@ -18150,7 +18151,7 @@
       "wiki": "Killzone (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 2526,
+        "downloads": 2547,
         "stars": 189,
         "age_days": 76,
         "releases": 8,
@@ -18213,9 +18214,9 @@
       "wiki": "God of War: Chains of Olympus",
       "box_art": null,
       "quality_signals": {
-        "downloads": 27109,
-        "stars": 244,
-        "age_days": 59,
+        "downloads": 27333,
+        "stars": 245,
+        "age_days": 60,
         "releases": 11,
         "contributors": 3,
         "ai": false,
@@ -18278,8 +18279,8 @@
       "wiki": "Monster Hunter Freedom Unite",
       "box_art": null,
       "quality_signals": {
-        "downloads": 11737,
-        "stars": 121,
+        "downloads": 11886,
+        "stars": 123,
         "age_days": 57,
         "releases": 41,
         "contributors": 5,
@@ -18340,16 +18341,16 @@
       "wiki": "The 3rd Birthday",
       "box_art": null,
       "quality_signals": {
-        "downloads": 9894,
-        "stars": 67,
-        "age_days": 80,
+        "downloads": 10042,
+        "stars": 68,
+        "age_days": 81,
         "releases": 30,
         "contributors": 3,
         "ai": false,
         "emu": false,
         "checked": "2026-12-16"
       },
-      "tier": "comunidad",
+      "tier": "curado",
       "lb": {
         "id": 550,
         "players": 1,
@@ -18407,16 +18408,16 @@
       "wiki": "Alien Resurrection (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8218,
+        "downloads": 8230,
         "stars": 106,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 14,
         "contributors": 2,
         "ai": false,
         "emu": true,
         "checked": "2026-12-16"
       },
-      "tier": "experimental",
+      "tier": "comunidad",
       "lb": {
         "id": 11563,
         "players": 1,
@@ -18472,9 +18473,9 @@
       "wiki": "Rush 2: Extreme Racing USA",
       "box_art": null,
       "quality_signals": {
-        "downloads": 18900,
+        "downloads": 18942,
         "stars": 83,
-        "age_days": 72,
+        "age_days": 73,
         "releases": 66,
         "contributors": 3,
         "ai": false,
@@ -18534,7 +18535,7 @@
       "wiki": "Banjo-Tooie",
       "box_art": null,
       "quality_signals": {
-        "downloads": 6772,
+        "downloads": 6787,
         "stars": 121,
         "age_days": 79,
         "releases": 10,
@@ -18603,9 +18604,9 @@
       "wiki": "Virtua Fighter (video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 14919,
+        "downloads": 14938,
         "stars": 109,
-        "age_days": 66,
+        "age_days": 67,
         "releases": 25,
         "contributors": 1,
         "ai": true,
@@ -18672,9 +18673,9 @@
       "wiki": "Virtua Fighter 2",
       "box_art": null,
       "quality_signals": {
-        "downloads": 17740,
+        "downloads": 17774,
         "stars": 126,
-        "age_days": 66,
+        "age_days": 67,
         "releases": 28,
         "contributors": 2,
         "ai": true,
@@ -18741,7 +18742,7 @@
       "wiki": "Virtua Fighter 3",
       "box_art": null,
       "quality_signals": {
-        "downloads": 17455,
+        "downloads": 17490,
         "stars": 140,
         "age_days": 58,
         "releases": 24,
@@ -18807,9 +18808,9 @@
       "wiki": "CP System II",
       "box_art": null,
       "quality_signals": {
-        "downloads": 44213,
-        "stars": 357,
-        "age_days": 63,
+        "downloads": 44518,
+        "stars": 359,
+        "age_days": 64,
         "releases": 52,
         "contributors": 5,
         "ai": false,
@@ -18859,9 +18860,9 @@
       "wiki": "Super Smash Bros. for Nintendo 3DS and Wii U",
       "box_art": null,
       "quality_signals": {
-        "downloads": 8942,
+        "downloads": 8963,
         "stars": 149,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -18924,9 +18925,9 @@
       "wiki": "GoldenEye 007 (1997 video game)",
       "box_art": null,
       "quality_signals": {
-        "downloads": 30276,
-        "stars": 479,
-        "age_days": 60,
+        "downloads": 30374,
+        "stars": 480,
+        "age_days": 61,
         "releases": 3,
         "contributors": 3,
         "ai": false,
@@ -19000,8 +19001,8 @@
       "wiki": "Metroid Prime Remastered",
       "box_art": null,
       "quality_signals": {
-        "downloads": 43585,
-        "stars": 413,
+        "downloads": 43809,
+        "stars": 411,
         "age_days": 51,
         "releases": 14,
         "contributors": 3,
@@ -19071,8 +19072,8 @@
         "published_at": "2026-11-11T22:52:05Z"
       },
       "quality_signals": {
-        "downloads": 35718,
-        "stars": 1004,
+        "downloads": 35765,
+        "stars": 1003,
         "age_days": 52,
         "releases": 5,
         "contributors": 2,
@@ -19133,9 +19134,9 @@
         "published_at": "2026-11-14T04:01:30Z"
       },
       "quality_signals": {
-        "downloads": 31862,
+        "downloads": 31996,
         "stars": 308,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 8,
         "contributors": 4,
         "ai": false,
@@ -19195,9 +19196,9 @@
         "published_at": "2026-12-15T22:43:29Z"
       },
       "quality_signals": {
-        "downloads": 8408,
-        "stars": 124,
-        "age_days": 51,
+        "downloads": 8606,
+        "stars": 125,
+        "age_days": 52,
         "releases": 15,
         "contributors": 1,
         "ai": false,
@@ -19263,9 +19264,9 @@
         "published_at": "2026-12-14T18:03:34Z"
       },
       "quality_signals": {
-        "downloads": 148462,
-        "stars": 937,
-        "age_days": 54,
+        "downloads": 149508,
+        "stars": 946,
+        "age_days": 55,
         "releases": 92,
         "contributors": 5,
         "ai": false,
@@ -19329,7 +19330,7 @@
         "published_at": "2026-12-12T22:36:35Z"
       },
       "quality_signals": {
-        "downloads": 39892,
+        "downloads": 40112,
         "stars": 336,
         "age_days": 47,
         "releases": 26,
@@ -19463,7 +19464,7 @@
         "published_at": "2026-11-01T12:14:49Z"
       },
       "quality_signals": {
-        "downloads": 15660,
+        "downloads": 15736,
         "stars": 254,
         "age_days": 61,
         "releases": 21,
@@ -19568,9 +19569,9 @@
         "published_at": "2026-12-14T19:56:12Z"
       },
       "quality_signals": {
-        "downloads": 544166,
-        "stars": 9180,
-        "age_days": 47,
+        "downloads": 548125,
+        "stars": 9217,
+        "age_days": 48,
         "releases": 27,
         "contributors": 5,
         "ai": true,
@@ -19679,10 +19680,10 @@
         "published_at": "2026-12-03T11:10:59Z"
       },
       "quality_signals": {
-        "downloads": 29508,
-        "stars": 458,
+        "downloads": 29737,
+        "stars": 460,
         "age_days": 45,
-        "releases": 63,
+        "releases": 64,
         "contributors": 5,
         "ai": true,
         "emu": false,
@@ -19745,9 +19746,9 @@
         "published_at": "2026-12-14T08:26:20Z"
       },
       "quality_signals": {
-        "downloads": 231120,
-        "stars": 2651,
-        "age_days": 69,
+        "downloads": 231810,
+        "stars": 2652,
+        "age_days": 70,
         "releases": 13,
         "contributors": 1,
         "ai": false,
@@ -19809,9 +19810,9 @@
         "published_at": "2026-12-11T01:17:42Z"
       },
       "quality_signals": {
-        "downloads": 78765,
-        "stars": 593,
-        "age_days": 66,
+        "downloads": 79017,
+        "stars": 594,
+        "age_days": 67,
         "releases": 68,
         "contributors": 5,
         "ai": false,
@@ -19872,9 +19873,9 @@
         "published_at": "2026-11-14T13:15:02Z"
       },
       "quality_signals": {
-        "downloads": 47821,
-        "stars": 865,
-        "age_days": 46,
+        "downloads": 48044,
+        "stars": 867,
+        "age_days": 47,
         "releases": 12,
         "contributors": 2,
         "ai": false,
@@ -19937,9 +19938,9 @@
         "published_at": "2026-11-04T18:41:32Z"
       },
       "quality_signals": {
-        "downloads": 6799,
+        "downloads": 6843,
         "stars": 221,
-        "age_days": 201,
+        "age_days": 202,
         "releases": 10,
         "contributors": 2,
         "ai": false,
@@ -19998,9 +19999,9 @@
         "published_at": "2026-10-09T18:25:28Z"
       },
       "quality_signals": {
-        "downloads": 6291,
+        "downloads": 6307,
         "stars": 137,
-        "age_days": 70,
+        "age_days": 71,
         "releases": 9,
         "contributors": 2,
         "ai": false,
@@ -20063,9 +20064,9 @@
         "published_at": "2026-09-03T12:51:51Z"
       },
       "quality_signals": {
-        "downloads": 3495,
+        "downloads": 3504,
         "stars": 31,
-        "age_days": 103,
+        "age_days": 104,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -20128,9 +20129,9 @@
         "published_at": "2026-12-16T01:16:03Z"
       },
       "quality_signals": {
-        "downloads": 22407,
-        "stars": 156,
-        "age_days": 67,
+        "downloads": 22807,
+        "stars": 157,
+        "age_days": 68,
         "releases": 20,
         "contributors": 5,
         "ai": false,
@@ -20190,7 +20191,7 @@
         "published_at": "2026-12-13T22:05:04Z"
       },
       "quality_signals": {
-        "downloads": 5841,
+        "downloads": 5896,
         "stars": 70,
         "age_days": 70,
         "releases": 27,
@@ -20320,8 +20321,8 @@
         "published_at": "2026-12-12T18:49:23Z"
       },
       "quality_signals": {
-        "downloads": 12961,
-        "stars": 96,
+        "downloads": 13017,
+        "stars": 97,
         "age_days": 58,
         "releases": 79,
         "contributors": 4,
@@ -20385,7 +20386,7 @@
         "published_at": "2026-11-07T10:03:44Z"
       },
       "quality_signals": {
-        "downloads": 1969,
+        "downloads": 1987,
         "stars": 46,
         "age_days": 53,
         "releases": 8,
@@ -20510,7 +20511,7 @@
         "published_at": "2026-11-02T02:39:54Z"
       },
       "quality_signals": {
-        "downloads": 3089,
+        "downloads": 3103,
         "stars": 60,
         "age_days": 53,
         "releases": 4,
@@ -20572,9 +20573,9 @@
         "published_at": "2026-12-03T20:43:03Z"
       },
       "quality_signals": {
-        "downloads": 3156,
+        "downloads": 3179,
         "stars": 52,
-        "age_days": 48,
+        "age_days": 49,
         "releases": 4,
         "contributors": 1,
         "ai": true,
@@ -20634,9 +20635,9 @@
         "published_at": "2026-10-21T01:28:37Z"
       },
       "quality_signals": {
-        "downloads": 757,
+        "downloads": 760,
         "stars": 14,
-        "age_days": 58,
+        "age_days": 59,
         "releases": 2,
         "contributors": 1,
         "ai": true,
@@ -20698,8 +20699,8 @@
         "published_at": "2026-11-09T18:44:26Z"
       },
       "quality_signals": {
-        "downloads": 879,
-        "stars": 11,
+        "downloads": 884,
+        "stars": 12,
         "age_days": 59,
         "releases": 2,
         "contributors": 2,
@@ -20763,7 +20764,7 @@
         "published_at": "2026-12-01T08:16:04Z"
       },
       "quality_signals": {
-        "downloads": 2538,
+        "downloads": 2543,
         "stars": 17,
         "age_days": 85,
         "releases": 7,
@@ -20824,10 +20825,10 @@
         "published_at": "2026-12-13T11:05:47Z"
       },
       "quality_signals": {
-        "downloads": 1205,
+        "downloads": 1266,
         "stars": 44,
-        "age_days": 88,
-        "releases": 10,
+        "age_days": 89,
+        "releases": 11,
         "contributors": 3,
         "ai": false,
         "emu": false,
@@ -20877,8 +20878,8 @@
         "published_at": "2026-12-13T04:59:53Z"
       },
       "quality_signals": {
-        "downloads": 103909,
-        "stars": 1208,
+        "downloads": 104347,
+        "stars": 1210,
         "age_days": 60,
         "releases": 15,
         "contributors": 5,
@@ -20941,9 +20942,9 @@
         "published_at": "2026-11-14T22:10:27Z"
       },
       "quality_signals": {
-        "downloads": 103241,
-        "stars": 548,
-        "age_days": 69,
+        "downloads": 103464,
+        "stars": 552,
+        "age_days": 70,
         "releases": 31,
         "contributors": 4,
         "ai": true,
@@ -21004,7 +21005,7 @@
         "published_at": "2026-11-10T13:15:06Z"
       },
       "quality_signals": {
-        "downloads": 21022,
+        "downloads": 21047,
         "stars": 324,
         "age_days": 64,
         "releases": 15,
@@ -21066,9 +21067,9 @@
         "published_at": "2026-10-15T19:50:44Z"
       },
       "quality_signals": {
-        "downloads": 8166,
+        "downloads": 8176,
         "stars": 156,
-        "age_days": 105,
+        "age_days": 106,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -21131,9 +21132,9 @@
         "published_at": "2026-11-15T10:11:12Z"
       },
       "quality_signals": {
-        "downloads": 16927,
+        "downloads": 16959,
         "stars": 235,
-        "age_days": 66,
+        "age_days": 67,
         "releases": 16,
         "contributors": 3,
         "ai": true,
@@ -21196,8 +21197,8 @@
         "published_at": "2026-10-29T15:18:42Z"
       },
       "quality_signals": {
-        "downloads": 7883,
-        "stars": 96,
+        "downloads": 7927,
+        "stars": 97,
         "age_days": 64,
         "releases": 8,
         "contributors": 1,
@@ -21261,9 +21262,9 @@
         "published_at": "2026-11-19T04:11:01Z"
       },
       "quality_signals": {
-        "downloads": 9628,
+        "downloads": 9653,
         "stars": 98,
-        "age_days": 58,
+        "age_days": 59,
         "releases": 15,
         "contributors": 2,
         "ai": false,
@@ -21324,9 +21325,9 @@
         "published_at": "2026-11-15T20:17:55Z"
       },
       "quality_signals": {
-        "downloads": 11553,
-        "stars": 110,
-        "age_days": 48,
+        "downloads": 11588,
+        "stars": 109,
+        "age_days": 49,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -21390,7 +21391,7 @@
         "published_at": "2026-11-12T10:03:40Z"
       },
       "quality_signals": {
-        "downloads": 4717,
+        "downloads": 4745,
         "stars": 42,
         "age_days": 62,
         "releases": 11,
@@ -21453,7 +21454,7 @@
         "published_at": "2026-11-08T18:48:30Z"
       },
       "quality_signals": {
-        "downloads": 14009,
+        "downloads": 14050,
         "stars": 136,
         "age_days": 50,
         "releases": 15,
@@ -21519,9 +21520,9 @@
         "published_at": "2026-11-06T17:57:52Z"
       },
       "quality_signals": {
-        "downloads": 1399,
+        "downloads": 1409,
         "stars": 66,
-        "age_days": 54,
+        "age_days": 55,
         "releases": 9,
         "contributors": 1,
         "ai": true,
@@ -21582,9 +21583,9 @@
         "published_at": "2026-10-15T22:04:10Z"
       },
       "quality_signals": {
-        "downloads": 2773,
+        "downloads": 2779,
         "stars": 13,
-        "age_days": 61,
+        "age_days": 62,
         "releases": 2,
         "contributors": 2,
         "ai": false,
@@ -21644,7 +21645,7 @@
         "published_at": "2026-12-13T02:24:24Z"
       },
       "quality_signals": {
-        "downloads": 5045,
+        "downloads": 5089,
         "stars": 71,
         "age_days": 49,
         "releases": 7,
@@ -21707,7 +21708,7 @@
         "published_at": "2026-12-04T22:28:13Z"
       },
       "quality_signals": {
-        "downloads": 2142,
+        "downloads": 2149,
         "stars": 30,
         "age_days": 63,
         "releases": 3,
@@ -21770,7 +21771,7 @@
         "published_at": "2026-10-28T08:53:52Z"
       },
       "quality_signals": {
-        "downloads": 1520,
+        "downloads": 1528,
         "stars": 45,
         "age_days": 50,
         "releases": 1,
@@ -21832,7 +21833,7 @@
         "published_at": "2026-08-17T01:43:47Z"
       },
       "quality_signals": {
-        "downloads": 1265,
+        "downloads": 1268,
         "stars": 32,
         "age_days": 122,
         "releases": 1,
@@ -21896,9 +21897,9 @@
         "published_at": "2026-11-18T21:15:04Z"
       },
       "quality_signals": {
-        "downloads": 2783,
-        "stars": 39,
-        "age_days": 61,
+        "downloads": 2794,
+        "stars": 40,
+        "age_days": 62,
         "releases": 7,
         "contributors": 1,
         "ai": true,
@@ -21961,7 +21962,7 @@
         "published_at": "2026-12-12T20:59:24Z"
       },
       "quality_signals": {
-        "downloads": 5495,
+        "downloads": 5540,
         "stars": 25,
         "age_days": 50,
         "releases": 15,
@@ -22024,8 +22025,8 @@
         "published_at": "2026-12-12T07:03:02Z"
       },
       "quality_signals": {
-        "downloads": 12028,
-        "stars": 122,
+        "downloads": 12256,
+        "stars": 123,
         "age_days": 54,
         "releases": 21,
         "contributors": 3,
@@ -22087,9 +22088,9 @@
         "published_at": "2026-12-07T11:47:03Z"
       },
       "quality_signals": {
-        "downloads": 138325,
-        "stars": 1034,
-        "age_days": 106,
+        "downloads": 138966,
+        "stars": 1039,
+        "age_days": 107,
         "releases": 31,
         "contributors": 5,
         "ai": false,
@@ -22154,9 +22155,9 @@
         "published_at": "2026-11-23T17:48:22Z"
       },
       "quality_signals": {
-        "downloads": 41322,
-        "stars": 399,
-        "age_days": 100,
+        "downloads": 41430,
+        "stars": 400,
+        "age_days": 101,
         "releases": 13,
         "contributors": 5,
         "ai": false,
@@ -22221,9 +22222,9 @@
         "published_at": "2026-11-14T20:03:16Z"
       },
       "quality_signals": {
-        "downloads": 12210,
+        "downloads": 12241,
         "stars": 320,
-        "age_days": 121,
+        "age_days": 122,
         "releases": 7,
         "contributors": 3,
         "ai": false,
@@ -22284,7 +22285,7 @@
         "published_at": "2026-11-03T10:45:26Z"
       },
       "quality_signals": {
-        "downloads": 13779,
+        "downloads": 13797,
         "stars": 145,
         "age_days": 63,
         "releases": 15,
@@ -22349,8 +22350,8 @@
         "published_at": "2026-11-13T02:32:21Z"
       },
       "quality_signals": {
-        "downloads": 33690,
-        "stars": 246,
+        "downloads": 33842,
+        "stars": 245,
         "age_days": 46,
         "releases": 17,
         "contributors": 2,
@@ -22414,8 +22415,8 @@
         "published_at": "2026-12-01T02:47:48Z"
       },
       "quality_signals": {
-        "downloads": 89332,
-        "stars": 320,
+        "downloads": 89740,
+        "stars": 321,
         "age_days": 72,
         "releases": 44,
         "contributors": 3,
@@ -22476,7 +22477,7 @@
         "published_at": "2026-11-01T23:49:41Z"
       },
       "quality_signals": {
-        "downloads": 12064,
+        "downloads": 12097,
         "stars": 32,
         "age_days": 67,
         "releases": 4,
@@ -22540,9 +22541,9 @@
         "published_at": "2026-10-07T19:30:55Z"
       },
       "quality_signals": {
-        "downloads": 2433,
-        "stars": 42,
-        "age_days": 69,
+        "downloads": 2439,
+        "stars": 44,
+        "age_days": 70,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -22603,9 +22604,9 @@
         "published_at": "2026-10-06T02:41:57Z"
       },
       "quality_signals": {
-        "downloads": 12862,
+        "downloads": 12889,
         "stars": 229,
-        "age_days": 76,
+        "age_days": 77,
         "releases": 2,
         "contributors": 1,
         "ai": true,
@@ -22657,7 +22658,7 @@
       "genre": "Acción-aventura",
       "wiki": "Shadow of the Colossus (2018 video game)",
       "box_art": null,
-      "tier": "experimental",
+      "tier": "comunidad",
       "cached": {
         "platforms": [
           "windows-x86_64"
@@ -22666,9 +22667,9 @@
         "published_at": "2026-10-17T17:08:26Z"
       },
       "quality_signals": {
-        "downloads": 2323,
+        "downloads": 2329,
         "stars": 49,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 2,
         "contributors": 5,
         "ai": false,
@@ -22732,9 +22733,9 @@
         "published_at": "2026-12-05T00:55:10Z"
       },
       "quality_signals": {
-        "downloads": 3488,
+        "downloads": 3511,
         "stars": 88,
-        "age_days": 48,
+        "age_days": 49,
         "releases": 10,
         "contributors": 0,
         "ai": false,
@@ -22795,7 +22796,7 @@
         "published_at": "2026-10-18T12:39:39Z"
       },
       "quality_signals": {
-        "downloads": 1966,
+        "downloads": 1972,
         "stars": 39,
         "age_days": 59,
         "releases": 3,
@@ -22858,9 +22859,9 @@
         "published_at": "2026-11-18T00:22:04Z"
       },
       "quality_signals": {
-        "downloads": 7106,
-        "stars": 64,
-        "age_days": 60,
+        "downloads": 7137,
+        "stars": 63,
+        "age_days": 61,
         "releases": 12,
         "contributors": 1,
         "ai": false,
@@ -22921,9 +22922,9 @@
         "published_at": "2026-10-31T23:51:18Z"
       },
       "quality_signals": {
-        "downloads": 2517,
+        "downloads": 2526,
         "stars": 71,
-        "age_days": 49,
+        "age_days": 50,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -22984,9 +22985,9 @@
         "published_at": "2026-11-15T12:46:39Z"
       },
       "quality_signals": {
-        "downloads": 2534,
+        "downloads": 2558,
         "stars": 34,
-        "age_days": 61,
+        "age_days": 62,
         "releases": 10,
         "contributors": 1,
         "ai": true,
@@ -23047,9 +23048,9 @@
         "published_at": "2026-11-28T05:50:49Z"
       },
       "quality_signals": {
-        "downloads": 3387,
+        "downloads": 3409,
         "stars": 32,
-        "age_days": 52,
+        "age_days": 53,
         "releases": 10,
         "contributors": 1,
         "ai": false,
@@ -23108,9 +23109,9 @@
         "published_at": "2026-10-24T08:14:12Z"
       },
       "quality_signals": {
-        "downloads": 623,
+        "downloads": 628,
         "stars": 7,
-        "age_days": 301,
+        "age_days": 302,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -23171,7 +23172,7 @@
         "published_at": "2026-10-29T06:35:37Z"
       },
       "quality_signals": {
-        "downloads": 1170,
+        "downloads": 1176,
         "stars": 34,
         "age_days": 70,
         "releases": 1,
@@ -23236,9 +23237,9 @@
         "published_at": "2026-11-03T07:24:59Z"
       },
       "quality_signals": {
-        "downloads": 282789,
+        "downloads": 283117,
         "stars": 826,
-        "age_days": 70,
+        "age_days": 71,
         "releases": 60,
         "contributors": 5,
         "ai": false,
@@ -23301,8 +23302,8 @@
         "published_at": "2026-10-30T19:18:20Z"
       },
       "quality_signals": {
-        "downloads": 26264,
-        "stars": 552,
+        "downloads": 26342,
+        "stars": 553,
         "age_days": 165,
         "releases": 2,
         "contributors": 1,
@@ -23366,8 +23367,8 @@
         "published_at": "2026-12-03T10:44:23Z"
       },
       "quality_signals": {
-        "downloads": 35270,
-        "stars": 219,
+        "downloads": 35373,
+        "stars": 220,
         "age_days": 76,
         "releases": 21,
         "contributors": 2,
@@ -23431,7 +23432,7 @@
         "published_at": "2026-10-24T20:35:29Z"
       },
       "quality_signals": {
-        "downloads": 10647,
+        "downloads": 10675,
         "stars": 237,
         "age_days": 61,
         "releases": 8,
@@ -23496,9 +23497,9 @@
         "published_at": "2026-09-12T04:32:35Z"
       },
       "quality_signals": {
-        "downloads": 8040,
+        "downloads": 8074,
         "stars": 71,
-        "age_days": 163,
+        "age_days": 164,
         "releases": 12,
         "contributors": 1,
         "ai": false,
@@ -23561,9 +23562,9 @@
         "published_at": "2026-11-24T06:47:22Z"
       },
       "quality_signals": {
-        "downloads": 17498,
-        "stars": 262,
-        "age_days": 66,
+        "downloads": 17566,
+        "stars": 263,
+        "age_days": 67,
         "releases": 37,
         "contributors": 2,
         "ai": false,
@@ -23625,7 +23626,7 @@
         "published_at": "2026-10-15T18:36:03Z"
       },
       "quality_signals": {
-        "downloads": 15803,
+        "downloads": 16042,
         "stars": 41,
         "age_days": 64,
         "releases": 4,
@@ -23684,9 +23685,9 @@
         "published_at": "2026-11-13T14:21:08Z"
       },
       "quality_signals": {
-        "downloads": 12064,
-        "stars": 210,
-        "age_days": 48,
+        "downloads": 12195,
+        "stars": 211,
+        "age_days": 49,
         "releases": 16,
         "contributors": 5,
         "ai": false,
@@ -23747,7 +23748,7 @@
         "published_at": "2026-10-23T05:05:56Z"
       },
       "quality_signals": {
-        "downloads": 5376,
+        "downloads": 5424,
         "stars": 55,
         "age_days": 65,
         "releases": 2,
@@ -23809,7 +23810,7 @@
         "published_at": "2026-11-17T12:58:05Z"
       },
       "quality_signals": {
-        "downloads": 3142,
+        "downloads": 3150,
         "stars": 96,
         "age_days": 66,
         "releases": 32,
@@ -23869,7 +23870,7 @@
         "published_at": "2026-12-07T08:45:50Z"
       },
       "quality_signals": {
-        "downloads": 25788,
+        "downloads": 25929,
         "stars": 203,
         "age_days": 60,
         "releases": 17,
@@ -23935,7 +23936,7 @@
         "published_at": "2026-12-14T18:03:53Z"
       },
       "quality_signals": {
-        "downloads": 8716,
+        "downloads": 8809,
         "stars": 55,
         "age_days": 209,
         "releases": 23,
@@ -23997,7 +23998,7 @@
         "published_at": "2026-10-13T23:59:52Z"
       },
       "quality_signals": {
-        "downloads": 1421,
+        "downloads": 1425,
         "stars": 42,
         "age_days": 70,
         "releases": 2,
@@ -24063,9 +24064,9 @@
         "published_at": "2026-10-15T20:47:23Z"
       },
       "quality_signals": {
-        "downloads": 2316,
+        "downloads": 2321,
         "stars": 44,
-        "age_days": 67,
+        "age_days": 68,
         "releases": 14,
         "contributors": 3,
         "ai": false,
@@ -24125,9 +24126,9 @@
         "published_at": "2026-10-23T20:16:46Z"
       },
       "quality_signals": {
-        "downloads": 3154,
+        "downloads": 3166,
         "stars": 39,
-        "age_days": 54,
+        "age_days": 55,
         "releases": 18,
         "contributors": 1,
         "ai": false,
@@ -24185,9 +24186,9 @@
         "published_at": "2026-11-28T08:30:41Z"
       },
       "quality_signals": {
-        "downloads": 2345,
+        "downloads": 2356,
         "stars": 48,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 15,
         "contributors": 2,
         "ai": false,
@@ -24246,7 +24247,7 @@
         "published_at": "2026-10-19T23:59:36Z"
       },
       "quality_signals": {
-        "downloads": 1391,
+        "downloads": 1396,
         "stars": 36,
         "age_days": 57,
         "releases": 1,
@@ -24308,9 +24309,9 @@
         "published_at": "2026-11-14T18:47:10Z"
       },
       "quality_signals": {
-        "downloads": 2162,
+        "downloads": 2183,
         "stars": 18,
-        "age_days": 73,
+        "age_days": 74,
         "releases": 13,
         "contributors": 1,
         "ai": false,
@@ -24374,9 +24375,9 @@
         "published_at": "2026-10-26T10:35:56Z"
       },
       "quality_signals": {
-        "downloads": 900,
+        "downloads": 905,
         "stars": 16,
-        "age_days": 301,
+        "age_days": 302,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -24439,8 +24440,8 @@
         "published_at": "2026-12-05T07:48:23Z"
       },
       "quality_signals": {
-        "downloads": 163772,
-        "stars": 1348,
+        "downloads": 164618,
+        "stars": 1356,
         "age_days": 63,
         "releases": 45,
         "contributors": 5,
@@ -24503,9 +24504,9 @@
         "published_at": "2026-12-15T21:29:31Z"
       },
       "quality_signals": {
-        "downloads": 51581,
-        "stars": 332,
-        "age_days": 63,
+        "downloads": 52544,
+        "stars": 333,
+        "age_days": 64,
         "releases": 19,
         "contributors": 5,
         "ai": false,
@@ -24564,7 +24565,7 @@
         "published_at": "2026-11-01T17:38:30Z"
       },
       "quality_signals": {
-        "downloads": 18560,
+        "downloads": 18603,
         "stars": 278,
         "age_days": 75,
         "releases": 9,
@@ -24626,9 +24627,9 @@
         "published_at": "2026-11-08T00:09:05Z"
       },
       "quality_signals": {
-        "downloads": 12012,
-        "stars": 132,
-        "age_days": 58,
+        "downloads": 12029,
+        "stars": 133,
+        "age_days": 59,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -24691,7 +24692,7 @@
         "published_at": "2026-12-03T17:34:33Z"
       },
       "quality_signals": {
-        "downloads": 7163,
+        "downloads": 7178,
         "stars": 154,
         "age_days": 70,
         "releases": 9,
@@ -24753,14 +24754,14 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v2.4",
-        "published_at": "2026-12-16T00:59:56Z"
+        "latest_tag": "v2.4.1",
+        "published_at": "2026-12-16T15:48:38Z"
       },
       "quality_signals": {
-        "downloads": 6115,
-        "stars": 69,
+        "downloads": 6411,
+        "stars": 70,
         "age_days": 68,
-        "releases": 7,
+        "releases": 8,
         "contributors": 2,
         "ai": false,
         "emu": true,
@@ -24819,9 +24820,9 @@
         "published_at": "2026-11-02T05:51:22Z"
       },
       "quality_signals": {
-        "downloads": 5309,
-        "stars": 97,
-        "age_days": 60,
+        "downloads": 5329,
+        "stars": 98,
+        "age_days": 61,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -24884,7 +24885,7 @@
         "published_at": "2026-10-30T21:00:22Z"
       },
       "quality_signals": {
-        "downloads": 5788,
+        "downloads": 5806,
         "stars": 54,
         "age_days": 63,
         "releases": 16,
@@ -24959,9 +24960,9 @@
         "published_at": "2026-10-24T04:13:54Z"
       },
       "quality_signals": {
-        "downloads": 4753,
+        "downloads": 4763,
         "stars": 66,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 10,
         "contributors": 1,
         "ai": true,
@@ -25021,9 +25022,9 @@
         "published_at": "2026-11-15T01:01:58Z"
       },
       "quality_signals": {
-        "downloads": 3029,
-        "stars": 76,
-        "age_days": 93,
+        "downloads": 3044,
+        "stars": 75,
+        "age_days": 94,
         "releases": 8,
         "contributors": 3,
         "ai": false,
@@ -25145,8 +25146,8 @@
         "published_at": "2026-12-14T22:02:27Z"
       },
       "quality_signals": {
-        "downloads": 5032,
-        "stars": 111,
+        "downloads": 5084,
+        "stars": 112,
         "age_days": 49,
         "releases": 5,
         "contributors": 2,
@@ -25209,9 +25210,9 @@
         "published_at": "2026-12-11T19:41:50Z"
       },
       "quality_signals": {
-        "downloads": 10459,
-        "stars": 115,
-        "age_days": 57,
+        "downloads": 10502,
+        "stars": 116,
+        "age_days": 58,
         "releases": 30,
         "contributors": 2,
         "ai": true,
@@ -25274,7 +25275,7 @@
         "published_at": "2026-10-29T18:21:08Z"
       },
       "quality_signals": {
-        "downloads": 1633,
+        "downloads": 1642,
         "stars": 33,
         "age_days": 71,
         "releases": 16,
@@ -25336,7 +25337,7 @@
         "published_at": "2026-10-24T10:36:55Z"
       },
       "quality_signals": {
-        "downloads": 1209,
+        "downloads": 1213,
         "stars": 42,
         "age_days": 58,
         "releases": 4,
@@ -25399,9 +25400,9 @@
         "published_at": "2026-12-15T19:21:10Z"
       },
       "quality_signals": {
-        "downloads": 16952,
+        "downloads": 17270,
         "stars": 30,
-        "age_days": 69,
+        "age_days": 70,
         "releases": 54,
         "contributors": 1,
         "ai": false,
@@ -25460,9 +25461,9 @@
         "published_at": "2026-10-31T19:25:11Z"
       },
       "quality_signals": {
-        "downloads": 2304,
+        "downloads": 2326,
         "stars": 41,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 3,
         "contributors": 2,
         "ai": false,
@@ -25522,9 +25523,9 @@
         "published_at": "2026-12-13T13:51:09Z"
       },
       "quality_signals": {
-        "downloads": 1590,
+        "downloads": 1615,
         "stars": 11,
-        "age_days": 72,
+        "age_days": 73,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -25585,8 +25586,8 @@
         "published_at": "2026-10-23T22:54:17Z"
       },
       "quality_signals": {
-        "downloads": 542,
-        "stars": 16,
+        "downloads": 545,
+        "stars": 17,
         "age_days": 54,
         "releases": 6,
         "contributors": 1,
@@ -25648,9 +25649,9 @@
         "published_at": "2026-11-25T16:09:11Z"
       },
       "quality_signals": {
-        "downloads": 76526,
+        "downloads": 76762,
         "stars": 116,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 17,
         "contributors": 1,
         "ai": true,
@@ -25711,9 +25712,9 @@
         "published_at": "2026-11-25T00:36:53Z"
       },
       "quality_signals": {
-        "downloads": 603131,
-        "stars": 305,
-        "age_days": 59,
+        "downloads": 610770,
+        "stars": 307,
+        "age_days": 60,
         "releases": 54,
         "contributors": 5,
         "ai": false,
@@ -25775,9 +25776,9 @@
         "published_at": "2026-11-21T00:49:23Z"
       },
       "quality_signals": {
-        "downloads": 31677,
-        "stars": 415,
-        "age_days": 59,
+        "downloads": 31798,
+        "stars": 416,
+        "age_days": 60,
         "releases": 6,
         "contributors": 1,
         "ai": false,
@@ -25903,9 +25904,9 @@
         "published_at": "2026-10-25T20:35:46Z"
       },
       "quality_signals": {
-        "downloads": 9740,
+        "downloads": 9762,
         "stars": 181,
-        "age_days": 55,
+        "age_days": 56,
         "releases": 11,
         "contributors": 5,
         "ai": false,
@@ -25968,9 +25969,9 @@
       },
       "cover_name": "Super Robot Taisen 64 (Japan)",
       "quality_signals": {
-        "downloads": 14858,
+        "downloads": 14946,
         "stars": 59,
-        "age_days": 94,
+        "age_days": 95,
         "releases": 31,
         "contributors": 3,
         "ai": false,
@@ -26031,9 +26032,9 @@
         "published_at": "2026-12-07T15:07:29Z"
       },
       "quality_signals": {
-        "downloads": 24860,
-        "stars": 457,
-        "age_days": 58,
+        "downloads": 24917,
+        "stars": 458,
+        "age_days": 59,
         "releases": 83,
         "contributors": 5,
         "ai": false,
@@ -26095,9 +26096,9 @@
         "published_at": "2026-11-24T05:43:12Z"
       },
       "quality_signals": {
-        "downloads": 3829,
+        "downloads": 3838,
         "stars": 48,
-        "age_days": 85,
+        "age_days": 86,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -26158,9 +26159,9 @@
         "published_at": "2026-11-24T02:22:02Z"
       },
       "quality_signals": {
-        "downloads": 3601,
+        "downloads": 3623,
         "stars": 129,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 11,
         "contributors": 1,
         "ai": false,
@@ -26223,8 +26224,8 @@
         "published_at": "2026-12-10T07:06:55Z"
       },
       "quality_signals": {
-        "downloads": 18979,
-        "stars": 164,
+        "downloads": 19096,
+        "stars": 165,
         "age_days": 50,
         "releases": 32,
         "contributors": 2,
@@ -26362,7 +26363,7 @@
         "published_at": "2026-11-02T16:47:56Z"
       },
       "quality_signals": {
-        "downloads": 620,
+        "downloads": 621,
         "stars": 20,
         "age_days": 55,
         "releases": 6,
@@ -26429,7 +26430,7 @@
         "published_at": "2026-12-03T19:04:50Z"
       },
       "quality_signals": {
-        "downloads": 12514,
+        "downloads": 12535,
         "stars": 93,
         "age_days": 48,
         "releases": 24,
@@ -26490,14 +26491,14 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v0.2.91",
-        "published_at": "2026-12-16T01:14:07Z"
+        "latest_tag": "v0.2.94",
+        "published_at": "2026-12-16T13:58:32Z"
       },
       "quality_signals": {
-        "downloads": 16501,
+        "downloads": 16752,
         "stars": 53,
         "age_days": 50,
-        "releases": 95,
+        "releases": 98,
         "contributors": 4,
         "ai": false,
         "emu": false,
@@ -26557,9 +26558,9 @@
         "published_at": "2026-10-12T13:48:42Z"
       },
       "quality_signals": {
-        "downloads": 1989,
+        "downloads": 1996,
         "stars": 28,
-        "age_days": 64,
+        "age_days": 65,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -26620,9 +26621,9 @@
         "published_at": "2026-10-29T11:44:52Z"
       },
       "quality_signals": {
-        "downloads": 802,
+        "downloads": 805,
         "stars": 18,
-        "age_days": 47,
+        "age_days": 48,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -26683,9 +26684,9 @@
         "published_at": "2026-10-30T22:33:05Z"
       },
       "quality_signals": {
-        "downloads": 3237,
+        "downloads": 3257,
         "stars": 69,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 5,
         "contributors": 2,
         "ai": false,
@@ -26748,9 +26749,9 @@
         "published_at": "2026-10-12T03:13:37Z"
       },
       "quality_signals": {
-        "downloads": 1094,
+        "downloads": 1099,
         "stars": 22,
-        "age_days": 68,
+        "age_days": 69,
         "releases": 5,
         "contributors": 1,
         "ai": false,
@@ -26812,7 +26813,7 @@
         "published_at": "2026-10-23T01:30:36Z"
       },
       "quality_signals": {
-        "downloads": 1060,
+        "downloads": 1089,
         "stars": 22,
         "age_days": 55,
         "releases": 2,
@@ -26877,9 +26878,9 @@
         "published_at": "2026-11-08T05:12:13Z"
       },
       "quality_signals": {
-        "downloads": 87740,
-        "stars": 277,
-        "age_days": 69,
+        "downloads": 88066,
+        "stars": 281,
+        "age_days": 70,
         "releases": 22,
         "contributors": 5,
         "ai": false,
@@ -26943,9 +26944,9 @@
         "published_at": "2026-12-02T00:11:02Z"
       },
       "quality_signals": {
-        "downloads": 37114,
-        "stars": 406,
-        "age_days": 62,
+        "downloads": 37237,
+        "stars": 407,
+        "age_days": 63,
         "releases": 10,
         "contributors": 2,
         "ai": false,
@@ -27008,8 +27009,8 @@
         "published_at": "2026-12-09T16:54:17Z"
       },
       "quality_signals": {
-        "downloads": 25377,
-        "stars": 141,
+        "downloads": 25426,
+        "stars": 142,
         "age_days": 79,
         "releases": 25,
         "contributors": 1,
@@ -27068,7 +27069,7 @@
         "published_at": "2026-10-25T21:33:54Z"
       },
       "quality_signals": {
-        "downloads": 20949,
+        "downloads": 21018,
         "stars": 39,
         "age_days": 58,
         "releases": 19,
@@ -27133,7 +27134,7 @@
         "published_at": "2026-11-15T16:39:13Z"
       },
       "quality_signals": {
-        "downloads": 6946,
+        "downloads": 6962,
         "stars": 26,
         "age_days": 100,
         "releases": 5,
@@ -27198,9 +27199,9 @@
         "published_at": "2026-11-19T12:25:23Z"
       },
       "quality_signals": {
-        "downloads": 13862,
+        "downloads": 13912,
         "stars": 256,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 6,
         "contributors": 1,
         "ai": false,
@@ -27261,7 +27262,7 @@
         "published_at": "2026-10-29T03:38:46Z"
       },
       "quality_signals": {
-        "downloads": 5727,
+        "downloads": 5756,
         "stars": 134,
         "age_days": 56,
         "releases": 2,
@@ -27322,8 +27323,8 @@
         "published_at": "2026-11-23T21:10:22Z"
       },
       "quality_signals": {
-        "downloads": 9074,
-        "stars": 216,
+        "downloads": 9140,
+        "stars": 215,
         "age_days": 49,
         "releases": 14,
         "contributors": 3,
@@ -27388,7 +27389,7 @@
         "published_at": "2026-10-12T14:57:22Z"
       },
       "quality_signals": {
-        "downloads": 2324,
+        "downloads": 2329,
         "stars": 42,
         "age_days": 67,
         "releases": 4,
@@ -27450,8 +27451,8 @@
         "published_at": "2026-11-30T17:13:30Z"
       },
       "quality_signals": {
-        "downloads": 1574,
-        "stars": 200,
+        "downloads": 1590,
+        "stars": 202,
         "age_days": 66,
         "releases": 3,
         "contributors": 2,
@@ -27514,7 +27515,7 @@
         "published_at": "2026-11-21T19:28:51Z"
       },
       "quality_signals": {
-        "downloads": 11041,
+        "downloads": 11121,
         "stars": 90,
         "age_days": 54,
         "releases": 6,
@@ -27579,9 +27580,9 @@
         "published_at": "2026-11-26T08:34:13Z"
       },
       "quality_signals": {
-        "downloads": 10850,
+        "downloads": 10918,
         "stars": 64,
-        "age_days": 81,
+        "age_days": 82,
         "releases": 11,
         "contributors": 1,
         "ai": true,
@@ -27642,9 +27643,9 @@
         "published_at": "2026-10-20T04:29:55Z"
       },
       "quality_signals": {
-        "downloads": 1985,
+        "downloads": 1990,
         "stars": 51,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -27708,9 +27709,9 @@
         "published_at": "2026-12-06T15:00:16Z"
       },
       "quality_signals": {
-        "downloads": 1625,
+        "downloads": 1628,
         "stars": 21,
-        "age_days": 50,
+        "age_days": 51,
         "releases": 20,
         "contributors": 1,
         "ai": true,
@@ -27768,7 +27769,7 @@
         "published_at": "2026-11-17T01:13:34Z"
       },
       "quality_signals": {
-        "downloads": 2681,
+        "downloads": 2687,
         "stars": 41,
         "age_days": 71,
         "releases": 6,
@@ -27830,9 +27831,9 @@
         "published_at": "2026-12-02T21:19:40Z"
       },
       "quality_signals": {
-        "downloads": 1776,
+        "downloads": 1779,
         "stars": 26,
-        "age_days": 62,
+        "age_days": 63,
         "releases": 29,
         "contributors": 2,
         "ai": false,
@@ -27889,7 +27890,7 @@
         "published_at": "2026-11-03T17:02:56Z"
       },
       "quality_signals": {
-        "downloads": 3198,
+        "downloads": 3246,
         "stars": 12,
         "age_days": 48,
         "releases": 15,
@@ -27953,9 +27954,9 @@
         "published_at": "2026-11-14T21:30:45Z"
       },
       "quality_signals": {
-        "downloads": 44804,
+        "downloads": 44846,
         "stars": 630,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 18,
         "contributors": 5,
         "ai": false,
@@ -28018,9 +28019,9 @@
         "published_at": "2026-10-24T03:01:09Z"
       },
       "quality_signals": {
-        "downloads": 6807,
+        "downloads": 6814,
         "stars": 199,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 10,
         "contributors": 2,
         "ai": false,
@@ -28080,7 +28081,7 @@
         "published_at": "2026-11-06T01:11:21Z"
       },
       "quality_signals": {
-        "downloads": 18564,
+        "downloads": 18631,
         "stars": 264,
         "age_days": 156,
         "releases": 7,
@@ -28143,9 +28144,9 @@
         "published_at": "2026-11-24T15:53:58Z"
       },
       "quality_signals": {
-        "downloads": 2295,
+        "downloads": 2325,
         "stars": 42,
-        "age_days": 52,
+        "age_days": 53,
         "releases": 1,
         "contributors": 4,
         "ai": false,
@@ -28203,9 +28204,9 @@
         "published_at": "2026-12-04T16:42:42Z"
       },
       "quality_signals": {
-        "downloads": 20185,
+        "downloads": 20262,
         "stars": 154,
-        "age_days": 65,
+        "age_days": 66,
         "releases": 25,
         "contributors": 4,
         "ai": true,
@@ -28268,9 +28269,9 @@
         "published_at": "2026-12-03T22:12:39Z"
       },
       "quality_signals": {
-        "downloads": 31955,
+        "downloads": 32098,
         "stars": 171,
-        "age_days": 76,
+        "age_days": 77,
         "releases": 77,
         "contributors": 5,
         "ai": false,
@@ -28335,9 +28336,9 @@
       },
       "cover_name": "Pokemon - Black Version (USA, Europe) (NDSi Enhanced)",
       "quality_signals": {
-        "downloads": 30741,
+        "downloads": 30962,
         "stars": 178,
-        "age_days": 90,
+        "age_days": 91,
         "releases": 21,
         "contributors": 5,
         "ai": false,
@@ -28397,7 +28398,7 @@
         "published_at": "2026-12-10T21:22:30Z"
       },
       "quality_signals": {
-        "downloads": 50333,
+        "downloads": 50425,
         "stars": 151,
         "age_days": 57,
         "releases": 35,
@@ -28460,9 +28461,9 @@
         "published_at": "2026-11-14T14:22:43Z"
       },
       "quality_signals": {
-        "downloads": 2283,
+        "downloads": 2290,
         "stars": 85,
-        "age_days": 46,
+        "age_days": 47,
         "releases": 3,
         "contributors": 1,
         "ai": false,
@@ -28523,7 +28524,7 @@
         "published_at": "2026-12-10T20:12:46Z"
       },
       "quality_signals": {
-        "downloads": 14691,
+        "downloads": 14734,
         "stars": 43,
         "age_days": 46,
         "releases": 26,
@@ -28586,7 +28587,7 @@
         "published_at": "2026-10-26T18:02:48Z"
       },
       "quality_signals": {
-        "downloads": 1430,
+        "downloads": 1436,
         "stars": 17,
         "age_days": 50,
         "releases": 1,
@@ -28650,7 +28651,7 @@
         "published_at": "2026-12-07T21:41:45Z"
       },
       "quality_signals": {
-        "downloads": 663,
+        "downloads": 669,
         "stars": 35,
         "age_days": 56,
         "releases": 6,
@@ -28704,7 +28705,7 @@
       "genre": "Acción-aventura",
       "wiki": "Lego Dimensions",
       "box_art": null,
-      "tier": "experimental",
+      "tier": "comunidad",
       "cached": {
         "platforms": [
           "windows-x86_64"
@@ -28713,9 +28714,9 @@
         "published_at": "2026-12-05T14:58:34Z"
       },
       "quality_signals": {
-        "downloads": 7542,
+        "downloads": 7575,
         "stars": 49,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 98,
         "contributors": 5,
         "ai": true,
@@ -28775,9 +28776,9 @@
         "published_at": "2026-10-15T10:32:40Z"
       },
       "quality_signals": {
-        "downloads": 1153,
+        "downloads": 1162,
         "stars": 27,
-        "age_days": 61,
+        "age_days": 62,
         "releases": 1,
         "contributors": 1,
         "ai": true,
@@ -28838,9 +28839,9 @@
         "published_at": "2026-11-21T03:28:49Z"
       },
       "quality_signals": {
-        "downloads": 6519,
+        "downloads": 6551,
         "stars": 86,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 8,
         "contributors": 2,
         "ai": false,
@@ -28902,9 +28903,9 @@
         "published_at": "2026-11-30T07:53:39Z"
       },
       "quality_signals": {
-        "downloads": 2112,
+        "downloads": 2127,
         "stars": 36,
-        "age_days": 49,
+        "age_days": 50,
         "releases": 2,
         "contributors": 2,
         "ai": false,
@@ -28965,9 +28966,9 @@
         "published_at": "2026-10-11T09:36:22Z"
       },
       "quality_signals": {
-        "downloads": 2314,
+        "downloads": 2322,
         "stars": 44,
-        "age_days": 67,
+        "age_days": 68,
         "releases": 1,
         "contributors": 3,
         "ai": false,
@@ -29030,7 +29031,7 @@
         "published_at": "2026-10-21T03:27:35Z"
       },
       "quality_signals": {
-        "downloads": 55181,
+        "downloads": 55384,
         "stars": 285,
         "age_days": 62,
         "releases": 15,
@@ -29092,9 +29093,9 @@
         "published_at": "2026-12-12T21:07:51Z"
       },
       "quality_signals": {
-        "downloads": 78663,
-        "stars": 689,
-        "age_days": 62,
+        "downloads": 79118,
+        "stars": 690,
+        "age_days": 63,
         "releases": 25,
         "contributors": 5,
         "ai": false,
@@ -29157,9 +29158,9 @@
         "published_at": "2026-12-15T12:28:59Z"
       },
       "quality_signals": {
-        "downloads": 89394,
+        "downloads": 90153,
         "stars": 648,
-        "age_days": 73,
+        "age_days": 74,
         "releases": 70,
         "contributors": 5,
         "ai": false,
@@ -29222,9 +29223,9 @@
         "published_at": "2026-12-01T23:40:30Z"
       },
       "quality_signals": {
-        "downloads": 14001,
+        "downloads": 14113,
         "stars": 136,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 14,
         "contributors": 2,
         "ai": false,
@@ -29287,9 +29288,9 @@
         "published_at": "2026-10-25T22:17:04Z"
       },
       "quality_signals": {
-        "downloads": 6880,
+        "downloads": 6922,
         "stars": 96,
-        "age_days": 66,
+        "age_days": 67,
         "releases": 14,
         "contributors": 1,
         "ai": false,
@@ -29351,9 +29352,9 @@
         "published_at": "2026-11-12T15:12:11Z"
       },
       "quality_signals": {
-        "downloads": 30869,
+        "downloads": 30923,
         "stars": 244,
-        "age_days": 61,
+        "age_days": 62,
         "releases": 16,
         "contributors": 5,
         "ai": false,
@@ -29412,9 +29413,9 @@
         "published_at": "2026-11-15T09:17:11Z"
       },
       "quality_signals": {
-        "downloads": 14917,
+        "downloads": 14978,
         "stars": 125,
-        "age_days": 52,
+        "age_days": 53,
         "releases": 8,
         "contributors": 1,
         "ai": false,
@@ -29477,7 +29478,7 @@
         "published_at": "2026-11-27T20:45:53Z"
       },
       "quality_signals": {
-        "downloads": 6517,
+        "downloads": 6527,
         "stars": 63,
         "age_days": 57,
         "releases": 10,
@@ -29540,9 +29541,9 @@
         "published_at": "2026-10-30T16:10:17Z"
       },
       "quality_signals": {
-        "downloads": 6405,
+        "downloads": 6425,
         "stars": 90,
-        "age_days": 54,
+        "age_days": 55,
         "releases": 7,
         "contributors": 1,
         "ai": true,
@@ -29603,9 +29604,9 @@
         "published_at": "2026-11-06T11:54:48Z"
       },
       "quality_signals": {
-        "downloads": 3252,
+        "downloads": 3265,
         "stars": 75,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 8,
         "contributors": 1,
         "ai": false,
@@ -29667,9 +29668,9 @@
         "published_at": "2026-12-05T17:33:29Z"
       },
       "quality_signals": {
-        "downloads": 2607,
+        "downloads": 2619,
         "stars": 79,
-        "age_days": 49,
+        "age_days": 50,
         "releases": 9,
         "contributors": 5,
         "ai": true,
@@ -29729,7 +29730,7 @@
         "published_at": "2026-11-03T04:11:42Z"
       },
       "quality_signals": {
-        "downloads": 3238,
+        "downloads": 3245,
         "stars": 37,
         "age_days": 51,
         "releases": 7,
@@ -29791,7 +29792,7 @@
         "published_at": "2026-10-17T22:04:00Z"
       },
       "quality_signals": {
-        "downloads": 3116,
+        "downloads": 3134,
         "stars": 34,
         "age_days": 119,
         "releases": 12,
@@ -29853,7 +29854,7 @@
         "published_at": "2026-10-30T17:40:59Z"
       },
       "quality_signals": {
-        "downloads": 741,
+        "downloads": 744,
         "stars": 25,
         "age_days": 46,
         "releases": 2,
@@ -29914,9 +29915,9 @@
         "published_at": "2026-11-10T23:04:39Z"
       },
       "quality_signals": {
-        "downloads": 2749,
+        "downloads": 2760,
         "stars": 42,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 6,
         "contributors": 1,
         "ai": true,
@@ -29972,14 +29973,14 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.5.8",
-        "published_at": "2026-12-07T16:59:34Z"
+        "latest_tag": "v0.5.9",
+        "published_at": "2026-12-16T06:31:51Z"
       },
       "quality_signals": {
-        "downloads": 6699,
-        "stars": 87,
+        "downloads": 6814,
+        "stars": 88,
         "age_days": 50,
-        "releases": 28,
+        "releases": 30,
         "contributors": 5,
         "ai": false,
         "emu": false,
@@ -30038,9 +30039,9 @@
         "published_at": "2026-11-28T03:16:51Z"
       },
       "quality_signals": {
-        "downloads": 4176,
+        "downloads": 4230,
         "stars": 12,
-        "age_days": 62,
+        "age_days": 63,
         "releases": 11,
         "contributors": 3,
         "ai": true,
@@ -30100,7 +30101,7 @@
         "published_at": "2026-10-15T10:24:52Z"
       },
       "quality_signals": {
-        "downloads": 2391,
+        "downloads": 2404,
         "stars": 31,
         "age_days": 86,
         "releases": 17,
@@ -30169,9 +30170,9 @@
         "published_at": "2026-11-05T09:20:03Z"
       },
       "quality_signals": {
-        "downloads": 15476,
-        "stars": 173,
-        "age_days": 58,
+        "downloads": 15555,
+        "stars": 174,
+        "age_days": 59,
         "releases": 9,
         "contributors": 4,
         "ai": false,
@@ -30231,9 +30232,9 @@
         "published_at": "2026-11-06T09:11:59Z"
       },
       "quality_signals": {
-        "downloads": 13263,
+        "downloads": 13305,
         "stars": 133,
-        "age_days": 47,
+        "age_days": 48,
         "releases": 6,
         "contributors": 2,
         "ai": false,
@@ -30296,7 +30297,7 @@
         "published_at": "2026-11-16T09:16:55Z"
       },
       "quality_signals": {
-        "downloads": 11949,
+        "downloads": 11985,
         "stars": 205,
         "age_days": 45,
         "releases": 8,
@@ -30361,9 +30362,9 @@
         "published_at": "2026-11-23T02:55:57Z"
       },
       "quality_signals": {
-        "downloads": 9124,
-        "stars": 141,
-        "age_days": 42,
+        "downloads": 9226,
+        "stars": 142,
+        "age_days": 43,
         "releases": 3,
         "contributors": 4,
         "ai": false,
@@ -30483,9 +30484,9 @@
         "published_at": "2026-11-13T17:24:52Z"
       },
       "quality_signals": {
-        "downloads": 1018159,
+        "downloads": 1018688,
         "stars": 4337,
-        "age_days": 38,
+        "age_days": 39,
         "releases": 17,
         "contributors": 5,
         "ai": false,
@@ -30546,9 +30547,9 @@
         "published_at": "2026-12-15T15:32:13Z"
       },
       "quality_signals": {
-        "downloads": 415512,
-        "stars": 2227,
-        "age_days": 36,
+        "downloads": 420156,
+        "stars": 2234,
+        "age_days": 37,
         "releases": 27,
         "contributors": 5,
         "ai": false,
@@ -30609,9 +30610,9 @@
         "published_at": "2026-11-20T18:30:35Z"
       },
       "quality_signals": {
-        "downloads": 8572,
+        "downloads": 8601,
         "stars": 137,
-        "age_days": 40,
+        "age_days": 41,
         "releases": 4,
         "contributors": 5,
         "ai": false,
@@ -30670,9 +30671,9 @@
         "published_at": "2026-12-12T11:03:32Z"
       },
       "quality_signals": {
-        "downloads": 272321,
-        "stars": 1752,
-        "age_days": 44,
+        "downloads": 274586,
+        "stars": 1761,
+        "age_days": 45,
         "releases": 16,
         "contributors": 5,
         "ai": true,
@@ -30731,8 +30732,8 @@
         "published_at": "2026-12-15T02:55:14Z"
       },
       "quality_signals": {
-        "downloads": 357132,
-        "stars": 1312,
+        "downloads": 359963,
+        "stars": 1319,
         "age_days": 43,
         "releases": 100,
         "contributors": 5,
@@ -30795,9 +30796,9 @@
         "published_at": "2026-12-02T22:38:46Z"
       },
       "quality_signals": {
-        "downloads": 26142,
-        "stars": 456,
-        "age_days": 43,
+        "downloads": 26231,
+        "stars": 457,
+        "age_days": 44,
         "releases": 16,
         "contributors": 5,
         "ai": true,
@@ -30857,9 +30858,9 @@
         "published_at": "2026-12-06T05:14:42Z"
       },
       "quality_signals": {
-        "downloads": 7943,
-        "stars": 144,
-        "age_days": 43,
+        "downloads": 7960,
+        "stars": 143,
+        "age_days": 44,
         "releases": 19,
         "contributors": 1,
         "ai": false,
@@ -30918,7 +30919,7 @@
         "published_at": "2026-12-08T11:46:40Z"
       },
       "quality_signals": {
-        "downloads": 488,
+        "downloads": 503,
         "stars": 126,
         "age_days": 57,
         "releases": 1,
@@ -30982,8 +30983,8 @@
         "published_at": "2026-12-12T19:14:13Z"
       },
       "quality_signals": {
-        "downloads": 25138,
-        "stars": 151,
+        "downloads": 25324,
+        "stars": 152,
         "age_days": 53,
         "releases": 16,
         "contributors": 3,
@@ -31044,8 +31045,8 @@
         "published_at": "2026-12-15T15:13:57Z"
       },
       "quality_signals": {
-        "downloads": 517001,
-        "stars": 462,
+        "downloads": 540454,
+        "stars": 500,
         "age_days": 55,
         "releases": 22,
         "contributors": 5,
@@ -31107,9 +31108,9 @@
         "published_at": "2026-11-11T23:08:38Z"
       },
       "quality_signals": {
-        "downloads": 14175,
-        "stars": 311,
-        "age_days": 45,
+        "downloads": 14236,
+        "stars": 310,
+        "age_days": 46,
         "releases": 9,
         "contributors": 4,
         "ai": false,
@@ -31170,7 +31171,7 @@
         "published_at": "2026-11-16T14:59:42Z"
       },
       "quality_signals": {
-        "downloads": 9016,
+        "downloads": 9042,
         "stars": 194,
         "age_days": 44,
         "releases": 5,
@@ -31234,9 +31235,9 @@
         "published_at": "2026-11-09T00:35:23Z"
       },
       "quality_signals": {
-        "downloads": 3549,
-        "stars": 180,
-        "age_days": 38,
+        "downloads": 3575,
+        "stars": 179,
+        "age_days": 39,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -31296,7 +31297,7 @@
         "published_at": "2026-12-07T14:54:24Z"
       },
       "quality_signals": {
-        "downloads": 7512,
+        "downloads": 7541,
         "stars": 77,
         "age_days": 54,
         "releases": 19,
@@ -31361,9 +31362,9 @@
         "published_at": "2026-11-17T13:50:19Z"
       },
       "quality_signals": {
-        "downloads": 4302,
+        "downloads": 4317,
         "stars": 66,
-        "age_days": 37,
+        "age_days": 38,
         "releases": 15,
         "contributors": 2,
         "ai": false,
@@ -31422,9 +31423,9 @@
         "published_at": "2026-11-21T12:28:01Z"
       },
       "quality_signals": {
-        "downloads": 15577,
-        "stars": 101,
-        "age_days": 53,
+        "downloads": 15672,
+        "stars": 102,
+        "age_days": 54,
         "releases": 11,
         "contributors": 2,
         "ai": false,
@@ -31481,8 +31482,8 @@
         "published_at": "2026-12-15T21:47:33Z"
       },
       "quality_signals": {
-        "downloads": 51035,
-        "stars": 426,
+        "downloads": 51865,
+        "stars": 427,
         "age_days": 47,
         "releases": 61,
         "contributors": 5,
@@ -31545,9 +31546,9 @@
         "published_at": "2026-11-28T07:04:32Z"
       },
       "quality_signals": {
-        "downloads": 44399,
-        "stars": 457,
-        "age_days": 43,
+        "downloads": 45061,
+        "stars": 460,
+        "age_days": 44,
         "releases": 9,
         "contributors": 1,
         "ai": false,
@@ -31609,8 +31610,8 @@
         "published_at": "2026-12-11T16:14:03Z"
       },
       "quality_signals": {
-        "downloads": 8295,
-        "stars": 113,
+        "downloads": 8330,
+        "stars": 114,
         "age_days": 104,
         "releases": 16,
         "contributors": 2,
@@ -31675,7 +31676,7 @@
         "published_at": "2026-12-08T20:36:55Z"
       },
       "quality_signals": {
-        "downloads": 4688,
+        "downloads": 4718,
         "stars": 84,
         "age_days": 108,
         "releases": 12,
@@ -31738,7 +31739,7 @@
         "published_at": "2026-12-06T08:18:59Z"
       },
       "quality_signals": {
-        "downloads": 3394,
+        "downloads": 3402,
         "stars": 68,
         "age_days": 102,
         "releases": 9,
@@ -31803,7 +31804,7 @@
         "published_at": "2026-12-08T20:06:18Z"
       },
       "quality_signals": {
-        "downloads": 9354,
+        "downloads": 9403,
         "stars": 84,
         "age_days": 61,
         "releases": 10,
@@ -31867,9 +31868,9 @@
         "published_at": "2026-11-07T02:43:26Z"
       },
       "quality_signals": {
-        "downloads": 3016,
+        "downloads": 3033,
         "stars": 50,
-        "age_days": 44,
+        "age_days": 45,
         "releases": 1,
         "contributors": 1,
         "ai": false,
@@ -31930,7 +31931,7 @@
         "published_at": "2026-12-08T07:27:36Z"
       },
       "quality_signals": {
-        "downloads": 3645,
+        "downloads": 3660,
         "stars": 46,
         "age_days": 53,
         "releases": 18,
@@ -31992,9 +31993,9 @@
         "published_at": "2026-12-13T11:30:43Z"
       },
       "quality_signals": {
-        "downloads": 5704,
-        "stars": 136,
-        "age_days": 56,
+        "downloads": 5742,
+        "stars": 137,
+        "age_days": 57,
         "releases": 8,
         "contributors": 5,
         "ai": false,
@@ -32056,9 +32057,9 @@
         "published_at": "2026-10-24T16:39:28Z"
       },
       "quality_signals": {
-        "downloads": 4358,
+        "downloads": 4372,
         "stars": 24,
-        "age_days": 281,
+        "age_days": 282,
         "releases": 7,
         "contributors": 1,
         "ai": true,
@@ -32118,9 +32119,9 @@
         "published_at": "2026-11-21T14:45:44Z"
       },
       "quality_signals": {
-        "downloads": 15996,
+        "downloads": 16068,
         "stars": 83,
-        "age_days": 65,
+        "age_days": 66,
         "releases": 7,
         "contributors": 1,
         "ai": false,
@@ -32178,9 +32179,9 @@
         "published_at": "2026-11-23T08:24:57Z"
       },
       "quality_signals": {
-        "downloads": 4776,
+        "downloads": 4790,
         "stars": 33,
-        "age_days": 63,
+        "age_days": 64,
         "releases": 20,
         "contributors": 1,
         "ai": false,
@@ -32235,9 +32236,9 @@
         "published_at": "2026-10-22T14:54:57Z"
       },
       "quality_signals": {
-        "downloads": 8466,
+        "downloads": 8483,
         "stars": 263,
-        "age_days": 71,
+        "age_days": 72,
         "releases": 3,
         "contributors": 5,
         "ai": true,
@@ -32299,8 +32300,8 @@
         "published_at": "2026-11-24T00:21:32Z"
       },
       "quality_signals": {
-        "downloads": 2967,
-        "stars": 103,
+        "downloads": 2985,
+        "stars": 102,
         "age_days": 63,
         "releases": 15,
         "contributors": 3,
@@ -32361,9 +32362,9 @@
         "published_at": "2026-11-13T00:56:39Z"
       },
       "quality_signals": {
-        "downloads": 4838,
-        "stars": 88,
-        "age_days": 39,
+        "downloads": 4862,
+        "stars": 89,
+        "age_days": 40,
         "releases": 6,
         "contributors": 1,
         "ai": true,
@@ -32423,9 +32424,9 @@
         "published_at": "2026-11-13T18:24:13Z"
       },
       "quality_signals": {
-        "downloads": 2203,
+        "downloads": 2204,
         "stars": 66,
-        "age_days": 39,
+        "age_days": 40,
         "releases": 14,
         "contributors": 1,
         "ai": false,
@@ -32484,7 +32485,7 @@
         "published_at": "2026-11-25T11:49:26Z"
       },
       "quality_signals": {
-        "downloads": 1681,
+        "downloads": 1686,
         "stars": 55,
         "age_days": 49,
         "releases": 20,
@@ -32549,8 +32550,8 @@
         "published_at": "2026-11-16T21:34:34Z"
       },
       "quality_signals": {
-        "downloads": 3517,
-        "stars": 109,
+        "downloads": 3539,
+        "stars": 110,
         "age_days": 67,
         "releases": 12,
         "contributors": 5,
@@ -32611,9 +32612,9 @@
         "published_at": "2026-11-18T22:04:37Z"
       },
       "quality_signals": {
-        "downloads": 3882,
+        "downloads": 3899,
         "stars": 66,
-        "age_days": 46,
+        "age_days": 47,
         "releases": 13,
         "contributors": 1,
         "ai": false,
@@ -32675,9 +32676,9 @@
         "published_at": "2026-11-26T20:21:30Z"
       },
       "quality_signals": {
-        "downloads": 2756,
-        "stars": 39,
-        "age_days": 62,
+        "downloads": 2773,
+        "stars": 40,
+        "age_days": 63,
         "releases": 16,
         "contributors": 2,
         "ai": false,
@@ -32737,7 +32738,7 @@
         "published_at": "2026-12-13T23:51:29Z"
       },
       "quality_signals": {
-        "downloads": 7783,
+        "downloads": 7892,
         "stars": 57,
         "age_days": 54,
         "releases": 16,
@@ -32801,9 +32802,9 @@
         "published_at": "2026-12-10T18:30:17Z"
       },
       "quality_signals": {
-        "downloads": 58054,
-        "stars": 342,
-        "age_days": 63,
+        "downloads": 58551,
+        "stars": 344,
+        "age_days": 64,
         "releases": 34,
         "contributors": 2,
         "ai": true,
@@ -32863,8 +32864,8 @@
         "published_at": "2026-11-12T00:41:46Z"
       },
       "quality_signals": {
-        "downloads": 5186,
-        "stars": 105,
+        "downloads": 5202,
+        "stars": 106,
         "age_days": 64,
         "releases": 11,
         "contributors": 1,
@@ -32925,7 +32926,7 @@
         "published_at": "2026-10-25T10:58:30Z"
       },
       "quality_signals": {
-        "downloads": 4562,
+        "downloads": 4588,
         "stars": 37,
         "age_days": 64,
         "releases": 9,
@@ -32989,9 +32990,9 @@
         "published_at": "2026-12-14T12:50:42Z"
       },
       "quality_signals": {
-        "downloads": 27797,
+        "downloads": 28181,
         "stars": 205,
-        "age_days": 57,
+        "age_days": 58,
         "releases": 9,
         "contributors": 1,
         "ai": true,
@@ -33051,7 +33052,7 @@
         "published_at": "2026-12-11T11:53:13Z"
       },
       "quality_signals": {
-        "downloads": 134870,
+        "downloads": 136918,
         "stars": 254,
         "age_days": 41,
         "releases": 20,
@@ -33112,9 +33113,9 @@
         "published_at": "2026-12-13T18:58:26Z"
       },
       "quality_signals": {
-        "downloads": 7126,
-        "stars": 173,
-        "age_days": 58,
+        "downloads": 7212,
+        "stars": 174,
+        "age_days": 59,
         "releases": 16,
         "contributors": 5,
         "ai": false,
@@ -33176,16 +33177,16 @@
         "published_at": "2026-12-04T13:35:46Z"
       },
       "quality_signals": {
-        "downloads": 1788,
+        "downloads": 1797,
         "stars": 28,
-        "age_days": 59,
+        "age_days": 60,
         "releases": 8,
         "contributors": 1,
         "ai": false,
         "emu": false,
         "checked": "2026-12-16"
       },
-      "tier": "experimental",
+      "tier": "comunidad",
       "lb": {
         "id": 1123,
         "players": 4,
@@ -33253,10 +33254,10 @@
         "fanart": "https://images.launchbox-app.com/r2_52d4d053-79e2-4909-a252-a234ecacb3ed.jpg"
       },
       "quality_signals": {
-        "downloads": 15452,
+        "downloads": 15562,
         "stars": 161,
         "age_days": 47,
-        "releases": 16,
+        "releases": 17,
         "contributors": 2,
         "ai": false,
         "emu": false,
@@ -33318,7 +33319,7 @@
         "fanart": "https://images.launchbox-app.com/45f9a5b5-aa7f-4fca-a7de-c598ae4dd352.jpg"
       },
       "quality_signals": {
-        "downloads": 14949,
+        "downloads": 14992,
         "stars": 24,
         "age_days": 55,
         "releases": 17,
@@ -33381,8 +33382,8 @@
         "fanart": "https://images.launchbox-app.com/3146c5b7-3b97-46b4-a12d-9c1c7e28285a.jpg"
       },
       "quality_signals": {
-        "downloads": 13300,
-        "stars": 176,
+        "downloads": 13588,
+        "stars": 177,
         "age_days": 41,
         "releases": 12,
         "contributors": 5,
@@ -33444,9 +33445,9 @@
         "fanart": "https://images.launchbox-app.com/r2_e4d44cab-9ef0-4dbe-b7e9-638cd1c86905.jpg"
       },
       "quality_signals": {
-        "downloads": 4756,
+        "downloads": 4770,
         "stars": 34,
-        "age_days": 138,
+        "age_days": 139,
         "releases": 9,
         "contributors": 1,
         "ai": false,
@@ -33510,7 +33511,7 @@
         "fanart": "https://images.launchbox-app.com/483cca89-d2c1-467b-90a3-28f696a6d070.jpg"
       },
       "quality_signals": {
-        "downloads": 3052,
+        "downloads": 3065,
         "stars": 64,
         "age_days": 49,
         "releases": 2,
@@ -33575,7 +33576,7 @@
         "fanart": "https://images.launchbox-app.com/7b6e3a5d-0b23-4134-a6d7-89f16c9bed27.jpg"
       },
       "quality_signals": {
-        "downloads": 25808,
+        "downloads": 25954,
         "stars": 310,
         "age_days": 43,
         "releases": 78,
@@ -33640,7 +33641,7 @@
         "fanart": "https://images.launchbox-app.com/r2_5bde3d75-b13c-4717-9ae3-4f21171593fe.jpg"
       },
       "quality_signals": {
-        "downloads": 23955,
+        "downloads": 24210,
         "stars": 202,
         "age_days": 43,
         "releases": 28,
@@ -33702,7 +33703,7 @@
         "title": "https://images.launchbox-app.com/r2_af234710-2ea7-453f-b30f-7afc7cc6f09d.png"
       },
       "quality_signals": {
-        "downloads": 3951,
+        "downloads": 3962,
         "stars": 33,
         "age_days": 44,
         "releases": 10,
@@ -33766,8 +33767,8 @@
         "fanart": "https://images.launchbox-app.com/r2_cf74b132-9d3c-4898-8c71-f9aa09eea8c7.jpg"
       },
       "quality_signals": {
-        "downloads": 5853,
-        "stars": 22,
+        "downloads": 5899,
+        "stars": 23,
         "age_days": 45,
         "releases": 9,
         "contributors": 5,
@@ -33831,9 +33832,9 @@
         "fanart": "https://images.launchbox-app.com/4dd9bbcc-5712-45f3-8bd5-e6c0c35f6da1.jpg"
       },
       "quality_signals": {
-        "downloads": 18212,
-        "stars": 268,
-        "age_days": 35,
+        "downloads": 18365,
+        "stars": 270,
+        "age_days": 36,
         "releases": 30,
         "contributors": 5,
         "ai": false,
@@ -33894,9 +33895,9 @@
         "fanart": "https://images.launchbox-app.com/02a20576-6ff6-4a70-9cd1-c922b221410c.jpg"
       },
       "quality_signals": {
-        "downloads": 11056,
-        "stars": 79,
-        "age_days": 37,
+        "downloads": 11167,
+        "stars": 78,
+        "age_days": 38,
         "releases": 82,
         "contributors": 2,
         "ai": false,
@@ -33958,7 +33959,7 @@
         "fanart": "https://images.launchbox-app.com/69392e48-6404-496d-8cdf-b8c042e020e3.jpg"
       },
       "quality_signals": {
-        "downloads": 39684,
+        "downloads": 39799,
         "stars": 29,
         "age_days": 42,
         "releases": 4,
@@ -34024,7 +34025,7 @@
         "fanart": "https://images.launchbox-app.com/1d0ff1b2-fa07-4404-8f95-c3590cb7d081.png"
       },
       "quality_signals": {
-        "downloads": 10928,
+        "downloads": 11171,
         "stars": 151,
         "age_days": 41,
         "releases": 14,
@@ -34089,9 +34090,9 @@
         "fanart": "https://images.launchbox-app.com/b2b49209-8bdb-45dd-a091-177a1642d903.jpg"
       },
       "quality_signals": {
-        "downloads": 11075,
-        "stars": 85,
-        "age_days": 52,
+        "downloads": 11129,
+        "stars": 87,
+        "age_days": 53,
         "releases": 20,
         "contributors": 1,
         "ai": false,
@@ -34140,8 +34141,8 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v0.2.95",
-        "published_at": "2026-12-15T10:04:01Z"
+        "latest_tag": "v0.2.98",
+        "published_at": "2026-12-16T16:16:09Z"
       },
       "lb": {
         "id": 960,
@@ -34154,10 +34155,10 @@
         "fanart": "https://images.launchbox-app.com/5088657b-b301-40b6-b031-9994b0da19ee.jpg"
       },
       "quality_signals": {
-        "downloads": 18585,
+        "downloads": 18805,
         "stars": 39,
         "age_days": 50,
-        "releases": 97,
+        "releases": 100,
         "contributors": 3,
         "ai": false,
         "emu": false,
@@ -34218,9 +34219,9 @@
         "fanart": "https://images.launchbox-app.com/d5eb7c67-ae58-4632-82f7-b1d76ac1197f.jpg"
       },
       "quality_signals": {
-        "downloads": 6870,
-        "stars": 46,
-        "age_days": 44,
+        "downloads": 6958,
+        "stars": 47,
+        "age_days": 45,
         "releases": 12,
         "contributors": 1,
         "ai": false,
@@ -34279,7 +34280,7 @@
         "snap": "https://images.launchbox-app.com/03d203f1-a27a-490b-bd57-8e4b6f3df033.jpg"
       },
       "quality_signals": {
-        "downloads": 3572,
+        "downloads": 3577,
         "stars": 100,
         "age_days": 46,
         "releases": 13,
@@ -34343,7 +34344,7 @@
         "fanart": "https://images.launchbox-app.com/6260dd08-876c-44e8-a5ae-0d7083ae2aa6.png"
       },
       "quality_signals": {
-        "downloads": 4772,
+        "downloads": 4807,
         "stars": 96,
         "age_days": 36,
         "releases": 10,
@@ -34409,9 +34410,9 @@
         "fanart": "https://images.launchbox-app.com/eeb083a3-2274-40c4-8095-30d7a644537d.jpg"
       },
       "quality_signals": {
-        "downloads": 25090,
+        "downloads": 25148,
         "stars": 133,
-        "age_days": 35,
+        "age_days": 36,
         "releases": 9,
         "contributors": 1,
         "ai": false,
@@ -34474,7 +34475,7 @@
         "fanart": "https://images.launchbox-app.com/4e0dbba6-8205-4536-b992-c49f6350040b.jpg"
       },
       "quality_signals": {
-        "downloads": 27622,
+        "downloads": 27910,
         "stars": 40,
         "age_days": 133,
         "releases": 31,
@@ -34522,8 +34523,8 @@
       "tier": "curado",
       "cached": {
         "platforms": [],
-        "latest_tag": "v0.9.11",
-        "published_at": "2026-12-15T04:57:28Z"
+        "latest_tag": "v0.9.12",
+        "published_at": "2026-12-16T04:24:10Z"
       },
       "lb": {
         "id": 7029,
@@ -34536,10 +34537,10 @@
         "fanart": "https://images.launchbox-app.com/r2_16c5d479-56e2-4c0f-b8c0-2df71ed31fbd.png"
       },
       "quality_signals": {
-        "downloads": 50496,
-        "stars": 147,
+        "downloads": 51273,
+        "stars": 146,
         "age_days": 34,
-        "releases": 52,
+        "releases": 53,
         "contributors": 2,
         "ai": false,
         "emu": false,
@@ -34601,9 +34602,9 @@
         "fanart": "https://images.launchbox-app.com/r2_326d4bb7-c355-4f3a-872e-787f6ed7612a.jpg"
       },
       "quality_signals": {
-        "downloads": 11640,
+        "downloads": 11971,
         "stars": 39,
-        "age_days": 56,
+        "age_days": 57,
         "releases": 18,
         "contributors": 1,
         "ai": false,
@@ -34665,9 +34666,9 @@
         "fanart": "https://images.launchbox-app.com/r2_ef8f33b9-2e39-41c8-810d-c4b25254fb91.jpg"
       },
       "quality_signals": {
-        "downloads": 5377,
+        "downloads": 5399,
         "stars": 20,
-        "age_days": 37,
+        "age_days": 38,
         "releases": 11,
         "contributors": 1,
         "ai": false,
@@ -34730,9 +34731,9 @@
         "fanart": "https://images.launchbox-app.com/a1c88220-ceb8-4a8a-8640-7363b104357b.jpg"
       },
       "quality_signals": {
-        "downloads": 3643,
+        "downloads": 3655,
         "stars": 36,
-        "age_days": 37,
+        "age_days": 38,
         "releases": 10,
         "contributors": 1,
         "ai": false,
@@ -34793,7 +34794,7 @@
         "fanart": "https://images.launchbox-app.com/r2_8ea29444-decc-4705-b8a2-cdb1786f7820.png"
       },
       "quality_signals": {
-        "downloads": 3258,
+        "downloads": 3295,
         "stars": 79,
         "age_days": 69,
         "releases": 8,
@@ -34854,8 +34855,8 @@
         "logo": "https://images.launchbox-app.com/f2098ce9-1a23-47ee-b70a-2b2daec1240c.png"
       },
       "quality_signals": {
-        "downloads": 15968,
-        "stars": 117,
+        "downloads": 16160,
+        "stars": 119,
         "age_days": 63,
         "releases": 21,
         "contributors": 1,
@@ -34917,7 +34918,7 @@
         "fanart": "https://images.launchbox-app.com/r2_e3740c8f-472a-4f7c-90d4-21855fee764d.png"
       },
       "quality_signals": {
-        "downloads": 13053,
+        "downloads": 13113,
         "stars": 156,
         "age_days": 44,
         "releases": 17,
@@ -34980,9 +34981,9 @@
         "fanart": "https://images.launchbox-app.com/ca5fbea6-2834-4416-bcf1-4b22bfe648b8.jpg"
       },
       "quality_signals": {
-        "downloads": 11311,
+        "downloads": 11348,
         "stars": 123,
-        "age_days": 54,
+        "age_days": 55,
         "releases": 27,
         "contributors": 2,
         "ai": false,
@@ -35029,8 +35030,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.7.0-beta.4",
-        "published_at": "2026-12-15T14:34:26Z"
+        "latest_tag": "v0.7.0-beta.6",
+        "published_at": "2026-12-16T06:40:36Z"
       },
       "lb": {
         "id": 14414,
@@ -35040,10 +35041,10 @@
         "logo": "https://images.launchbox-app.com/216ac924-038b-4f0b-beea-893811788dc1.png"
       },
       "quality_signals": {
-        "downloads": 22970,
+        "downloads": 23435,
         "stars": 98,
         "age_days": 56,
-        "releases": 52,
+        "releases": 54,
         "contributors": 3,
         "ai": true,
         "emu": false,
@@ -35104,7 +35105,7 @@
         "fanart": "https://images.launchbox-app.com/f46f9ecc-5348-4921-826e-8de8b1d61237.jpg"
       },
       "quality_signals": {
-        "downloads": 6896,
+        "downloads": 6914,
         "stars": 29,
         "age_days": 47,
         "releases": 8,
@@ -35169,7 +35170,7 @@
         "fanart": "https://images.launchbox-app.com/r2_0e5cbae8-18b9-49c2-a76e-f7991380d496.png"
       },
       "quality_signals": {
-        "downloads": 2521,
+        "downloads": 2541,
         "stars": 19,
         "age_days": 75,
         "releases": 4,
@@ -35218,8 +35219,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.11.0-beta.2",
-        "published_at": "2026-12-15T13:33:48Z"
+        "latest_tag": "v0.11.0-beta.3",
+        "published_at": "2026-12-16T12:52:10Z"
       },
       "lb": {
         "id": 14414,
@@ -35229,9 +35230,9 @@
         "logo": "https://images.launchbox-app.com/216ac924-038b-4f0b-beea-893811788dc1.png"
       },
       "quality_signals": {
-        "downloads": 16411,
+        "downloads": 16650,
         "stars": 11,
-        "age_days": 56,
+        "age_days": 57,
         "releases": 100,
         "contributors": 4,
         "ai": true,
@@ -35294,9 +35295,9 @@
         "fanart": "https://images.launchbox-app.com/5f518482-088f-4e3a-978e-7136b2a139b0.jpg"
       },
       "quality_signals": {
-        "downloads": 19025,
-        "stars": 119,
-        "age_days": 62,
+        "downloads": 19117,
+        "stars": 121,
+        "age_days": 63,
         "releases": 12,
         "contributors": 3,
         "ai": false,
@@ -35359,9 +35360,9 @@
         "fanart": "https://images.launchbox-app.com/a1246ec5-c3de-41bd-9bc4-ca443ee1e663.jpg"
       },
       "quality_signals": {
-        "downloads": 12937,
+        "downloads": 13008,
         "stars": 109,
-        "age_days": 38,
+        "age_days": 39,
         "releases": 22,
         "contributors": 1,
         "ai": true,
@@ -35420,9 +35421,9 @@
         "fanart": "https://images.launchbox-app.com/57933fe4-42f4-4341-8ba2-c2fceab1e5b2.jpg"
       },
       "quality_signals": {
-        "downloads": 34108,
-        "stars": 202,
-        "age_days": 107,
+        "downloads": 34459,
+        "stars": 203,
+        "age_days": 108,
         "releases": 16,
         "contributors": 3,
         "ai": false,
@@ -35471,8 +35472,8 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v1.4.7",
-        "published_at": "2026-12-15T06:49:10Z"
+        "latest_tag": "v1.4.10",
+        "published_at": "2026-12-16T08:34:39Z"
       },
       "lb": {
         "id": 136132,
@@ -35486,10 +35487,10 @@
         "fanart": "https://images.launchbox-app.com/eeb083a3-2274-40c4-8095-30d7a644537d.jpg"
       },
       "quality_signals": {
-        "downloads": 148333,
-        "stars": 923,
-        "age_days": 33,
-        "releases": 66,
+        "downloads": 151312,
+        "stars": 931,
+        "age_days": 34,
+        "releases": 69,
         "contributors": 5,
         "ai": true,
         "emu": false,
@@ -35550,7 +35551,7 @@
         "fanart": "https://images.launchbox-app.com/6260dd08-876c-44e8-a5ae-0d7083ae2aa6.png"
       },
       "quality_signals": {
-        "downloads": 17359,
+        "downloads": 17408,
         "stars": 120,
         "age_days": 45,
         "releases": 12,
@@ -35612,7 +35613,7 @@
         "fanart": "https://images.launchbox-app.com/ee0e88bb-6d34-4771-8655-2c23aa2d4161.jpg"
       },
       "quality_signals": {
-        "downloads": 5555,
+        "downloads": 5565,
         "stars": 97,
         "age_days": 59,
         "releases": 12,
@@ -35663,8 +35664,8 @@
           "linux-x86_64",
           "windows-x86_64"
         ],
-        "latest_tag": "v0.2.76",
-        "published_at": "2026-12-15T23:25:51Z"
+        "latest_tag": "v0.2.79",
+        "published_at": "2026-12-16T16:10:13Z"
       },
       "lb": {
         "id": 270,
@@ -35677,10 +35678,10 @@
         "fanart": "https://images.launchbox-app.com/82da0b7c-91b0-49c2-9d68-3a40859417d6.png"
       },
       "quality_signals": {
-        "downloads": 16471,
+        "downloads": 16761,
         "stars": 39,
         "age_days": 50,
-        "releases": 78,
+        "releases": 81,
         "contributors": 3,
         "ai": false,
         "emu": false,
@@ -35740,9 +35741,9 @@
         "fanart": "https://images.launchbox-app.com/r2_326d4bb7-c355-4f3a-872e-787f6ed7612a.jpg"
       },
       "quality_signals": {
-        "downloads": 7681,
+        "downloads": 7738,
         "stars": 46,
-        "age_days": 56,
+        "age_days": 57,
         "releases": 24,
         "contributors": 1,
         "ai": false,
@@ -35805,7 +35806,7 @@
         "fanart": "https://images.launchbox-app.com/6db46935-beb0-40c4-9f44-51d96d24ae64.jpg"
       },
       "quality_signals": {
-        "downloads": 3544,
+        "downloads": 3578,
         "stars": 65,
         "age_days": 38,
         "releases": 3,
@@ -35870,7 +35871,7 @@
         "fanart": "https://images.launchbox-app.com/8a2b8fed-b653-4565-934a-c923b54a523a.jpg"
       },
       "quality_signals": {
-        "downloads": 3544,
+        "downloads": 3578,
         "stars": 65,
         "age_days": 38,
         "releases": 3,
@@ -35923,9 +35924,9 @@
         "published_at": "2026-12-14T11:35:36Z"
       },
       "quality_signals": {
-        "downloads": 23105,
-        "stars": 212,
-        "age_days": 37,
+        "downloads": 23269,
+        "stars": 213,
+        "age_days": 38,
         "releases": 48,
         "contributors": 5,
         "ai": false,
@@ -35980,8 +35981,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v1.2.0",
-        "published_at": "2026-11-21T18:02:07Z"
+        "latest_tag": "v1.3.1",
+        "published_at": "2026-12-16T06:33:14Z"
       },
       "lb": {
         "id": 472304,
@@ -35993,10 +35994,10 @@
         "fanart": "https://images.launchbox-app.com/r2_5d9c5910-4931-4969-a3e4-723742b5d32b.png"
       },
       "quality_signals": {
-        "downloads": 34203,
-        "stars": 395,
-        "age_days": 35,
-        "releases": 6,
+        "downloads": 34994,
+        "stars": 398,
+        "age_days": 36,
+        "releases": 8,
         "contributors": 3,
         "ai": true,
         "emu": false,
@@ -36056,7 +36057,7 @@
         "fanart": "https://images.launchbox-app.com/f2fa45db-0f36-4691-8ad6-800c07ca34b3.jpg"
       },
       "quality_signals": {
-        "downloads": 7340,
+        "downloads": 7365,
         "stars": 31,
         "age_days": 137,
         "releases": 10,
@@ -36121,8 +36122,8 @@
         "fanart": "https://images.launchbox-app.com/2f45e0b2-cc6d-4550-b7fe-c24cf751287a.jpg"
       },
       "quality_signals": {
-        "downloads": 43213,
-        "stars": 1057,
+        "downloads": 43461,
+        "stars": 1058,
         "age_days": 628,
         "releases": 2,
         "contributors": 5,
@@ -36184,7 +36185,7 @@
         "fanart": "https://images.launchbox-app.com/r2_d0b6567a-3cce-4312-867d-5110edc0f25c.jpg"
       },
       "quality_signals": {
-        "downloads": 7113,
+        "downloads": 7130,
         "stars": 125,
         "age_days": 44,
         "releases": 6,
@@ -36246,9 +36247,9 @@
         "title": "https://images.launchbox-app.com/733b228f-6186-4a6c-98a7-270b74879842.jpg"
       },
       "quality_signals": {
-        "downloads": 1584,
+        "downloads": 1588,
         "stars": 25,
-        "age_days": 44,
+        "age_days": 45,
         "releases": 5,
         "contributors": 1,
         "ai": true,
@@ -36311,9 +36312,9 @@
         "fanart": "https://images.launchbox-app.com/r2_5a47fe1a-97d7-4e2e-b33d-cff5d82144ba.jpg"
       },
       "quality_signals": {
-        "downloads": 7244,
+        "downloads": 7405,
         "stars": 116,
-        "age_days": 43,
+        "age_days": 44,
         "releases": 8,
         "contributors": 1,
         "ai": false,
@@ -36377,8 +36378,8 @@
         "fanart": "https://images.launchbox-app.com/cc3e3d1c-044c-4078-ae53-061378ddff7a.jpg"
       },
       "quality_signals": {
-        "downloads": 65477,
-        "stars": 367,
+        "downloads": 66081,
+        "stars": 369,
         "age_days": 36,
         "releases": 22,
         "contributors": 5,
@@ -36440,8 +36441,8 @@
         "title": "https://images.launchbox-app.com/7134bd25-a475-43e7-acc2-6aa5c9969549.png"
       },
       "quality_signals": {
-        "downloads": 24574,
-        "stars": 62,
+        "downloads": 24782,
+        "stars": 64,
         "age_days": 50,
         "releases": 16,
         "contributors": 2,
@@ -36504,9 +36505,9 @@
         "fanart": "https://images.launchbox-app.com/bff7b5a9-b4bf-4f7d-bae2-6acff6972be1.jpg"
       },
       "quality_signals": {
-        "downloads": 52665,
-        "stars": 406,
-        "age_days": 36,
+        "downloads": 53114,
+        "stars": 407,
+        "age_days": 37,
         "releases": 21,
         "contributors": 4,
         "ai": false,
@@ -36568,9 +36569,9 @@
         "fanart": "https://images.launchbox-app.com/f3b61dcd-d896-47f6-b5c2-bde4e66c98b0.png"
       },
       "quality_signals": {
-        "downloads": 12547,
-        "stars": 127,
-        "age_days": 51,
+        "downloads": 12731,
+        "stars": 128,
+        "age_days": 52,
         "releases": 9,
         "contributors": 3,
         "ai": true,
@@ -36631,7 +36632,7 @@
         "fanart": "https://images.launchbox-app.com/5d24f99f-e62f-4ddc-a53e-1f9c7fdc19ca.jpg"
       },
       "quality_signals": {
-        "downloads": 3388,
+        "downloads": 3400,
         "stars": 37,
         "age_days": 78,
         "releases": 18,
@@ -36695,7 +36696,7 @@
         "fanart": "https://images.launchbox-app.com/ad585e06-bb9c-4b8a-b37f-49e310565978.jpg"
       },
       "quality_signals": {
-        "downloads": 24325,
+        "downloads": 24797,
         "stars": 437,
         "age_days": 41,
         "releases": 25,
@@ -36760,9 +36761,9 @@
         "fanart": "https://images.launchbox-app.com/305f8932-16f5-4981-bc66-c8404daff33a.jpg"
       },
       "quality_signals": {
-        "downloads": 5354,
+        "downloads": 5372,
         "stars": 16,
-        "age_days": 43,
+        "age_days": 44,
         "releases": 24,
         "contributors": 2,
         "ai": false,
@@ -36825,7 +36826,7 @@
         "fanart": "https://images.launchbox-app.com/3b7d95ea-1851-49f6-8c42-e3233fc2a437.jpg"
       },
       "quality_signals": {
-        "downloads": 21320,
+        "downloads": 21437,
         "stars": 183,
         "age_days": 79,
         "releases": 13,
@@ -36887,9 +36888,9 @@
         "fanart": "https://images.launchbox-app.com/r2_ef8f33b9-2e39-41c8-810d-c4b25254fb91.jpg"
       },
       "quality_signals": {
-        "downloads": 15415,
+        "downloads": 15429,
         "stars": 46,
-        "age_days": 40,
+        "age_days": 41,
         "releases": 15,
         "contributors": 1,
         "ai": false,
@@ -36952,8 +36953,8 @@
         "fanart": "https://images.launchbox-app.com/1e69910a-7ca4-44ec-a760-02efe1678370.jpg"
       },
       "quality_signals": {
-        "downloads": 9209,
-        "stars": 92,
+        "downloads": 9277,
+        "stars": 93,
         "age_days": 58,
         "releases": 10,
         "contributors": 4,
@@ -37015,9 +37016,9 @@
         "fanart": "https://images.launchbox-app.com/a51a728a-9248-4d00-bf6f-0e4337d1fe14.jpg"
       },
       "quality_signals": {
-        "downloads": 5740,
-        "stars": 63,
-        "age_days": 34,
+        "downloads": 5770,
+        "stars": 62,
+        "age_days": 35,
         "releases": 2,
         "contributors": 1,
         "ai": false,
@@ -37070,7 +37071,7 @@
         "published_at": "2026-11-17T14:57:52Z"
       },
       "quality_signals": {
-        "downloads": 2933,
+        "downloads": 2943,
         "stars": 58,
         "age_days": 33,
         "releases": 5,
@@ -37135,9 +37136,9 @@
         "fanart": "https://images.launchbox-app.com/5d29bd6c-398f-4b34-979c-10b3558892bd.jpg"
       },
       "quality_signals": {
-        "downloads": 3063,
+        "downloads": 3067,
         "stars": 11,
-        "age_days": 41,
+        "age_days": 42,
         "releases": 18,
         "contributors": 2,
         "ai": false,
@@ -37197,7 +37198,7 @@
         "fanart": "https://images.launchbox-app.com/ca6ec37e-2538-4294-a20e-6ecb7e418a7d.jpg"
       },
       "quality_signals": {
-        "downloads": 6348,
+        "downloads": 6376,
         "stars": 109,
         "age_days": 29,
         "releases": 9,
@@ -37260,9 +37261,9 @@
         "fanart": "https://images.launchbox-app.com/30f9305f-f60b-4e01-aa0e-f2b6007eec37.jpg"
       },
       "quality_signals": {
-        "downloads": 131454,
-        "stars": 707,
-        "age_days": 35,
+        "downloads": 132366,
+        "stars": 713,
+        "age_days": 36,
         "releases": 36,
         "contributors": 5,
         "ai": false,
@@ -37324,8 +37325,8 @@
         "fanart": "https://images.launchbox-app.com/r2_b3bd3f83-d0fa-49e4-a106-deb7dc431f5c.jpg"
       },
       "quality_signals": {
-        "downloads": 9240,
-        "stars": 196,
+        "downloads": 9287,
+        "stars": 194,
         "age_days": 106,
         "releases": 6,
         "contributors": 5,
@@ -37389,7 +37390,7 @@
         "fanart": "https://images.launchbox-app.com/467b83ab-1021-4b83-b341-4f4cf7a5368d.jpg"
       },
       "quality_signals": {
-        "downloads": 10486,
+        "downloads": 10611,
         "stars": 78,
         "age_days": 52,
         "releases": 30,
@@ -37472,7 +37473,7 @@
         "--boot"
       ],
       "quality_signals": {
-        "downloads": 18568,
+        "downloads": 18715,
         "stars": 123,
         "age_days": 32,
         "releases": 19,
@@ -37536,8 +37537,8 @@
         "title": "https://images.launchbox-app.com/61ac071b-bd44-4c21-880c-2e813fc00aa6.png"
       },
       "quality_signals": {
-        "downloads": 9715,
-        "stars": 104,
+        "downloads": 9945,
+        "stars": 105,
         "age_days": 38,
         "releases": 18,
         "contributors": 1,
@@ -37599,9 +37600,9 @@
         "fanart": "https://images.launchbox-app.com/35d99063-94c7-44c2-afcb-ce775a096cde.jpg"
       },
       "quality_signals": {
-        "downloads": 3268,
+        "downloads": 3295,
         "stars": 23,
-        "age_days": 51,
+        "age_days": 52,
         "releases": 13,
         "contributors": 1,
         "ai": true,
@@ -37664,7 +37665,7 @@
         "fanart": "https://images.launchbox-app.com/r2_3473a836-6563-4c47-8b89-555a1842756e.png"
       },
       "quality_signals": {
-        "downloads": 3822,
+        "downloads": 3834,
         "stars": 13,
         "age_days": 51,
         "releases": 17,
@@ -37725,9 +37726,9 @@
         "fanart": "https://images.launchbox-app.com/b2ac4f3f-622e-4fb5-aeec-dd99ff2da9d9.jpg"
       },
       "quality_signals": {
-        "downloads": 3016,
-        "stars": 58,
-        "age_days": 36,
+        "downloads": 3057,
+        "stars": 57,
+        "age_days": 37,
         "releases": 23,
         "contributors": 2,
         "ai": false,
@@ -37786,9 +37787,9 @@
         "fanart": "https://images.launchbox-app.com/f228d707-8e07-4736-846c-279e20b88bb4.jpg"
       },
       "quality_signals": {
-        "downloads": 32861,
+        "downloads": 32910,
         "stars": 266,
-        "age_days": 103,
+        "age_days": 104,
         "releases": 40,
         "contributors": 1,
         "ai": false,
@@ -37851,9 +37852,9 @@
         "fanart": "https://images.launchbox-app.com/68efcde6-becb-42c0-b9c7-f47df6d0ba7e.jpg"
       },
       "quality_signals": {
-        "downloads": 9774,
+        "downloads": 9825,
         "stars": 109,
-        "age_days": 65,
+        "age_days": 66,
         "releases": 11,
         "contributors": 1,
         "ai": false,
@@ -37900,8 +37901,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.2.3",
-        "published_at": "2026-11-26T03:59:14Z"
+        "latest_tag": "v0.3.0",
+        "published_at": "2026-12-16T16:01:19Z"
       },
       "lb": {
         "id": 209302,
@@ -37914,10 +37915,10 @@
         "fanart": "https://images.launchbox-app.com/e43f9275-2834-4f46-8c74-e0ae9ed1af4a.jpg"
       },
       "quality_signals": {
-        "downloads": 38507,
-        "stars": 24,
+        "downloads": 39159,
+        "stars": 26,
         "age_days": 31,
-        "releases": 8,
+        "releases": 9,
         "contributors": 2,
         "ai": false,
         "emu": false,
@@ -37976,7 +37977,7 @@
         "fanart": "https://images.launchbox-app.com/aaabaa60-73dc-4b75-b977-fb2ae83cf273.jpg"
       },
       "quality_signals": {
-        "downloads": 3982,
+        "downloads": 3995,
         "stars": 42,
         "age_days": 38,
         "releases": 10,
@@ -38039,7 +38040,7 @@
         "fanart": "https://images.launchbox-app.com/833bba77-5178-40a9-812a-0b2dd17711cc.png"
       },
       "quality_signals": {
-        "downloads": 2585,
+        "downloads": 2595,
         "stars": 48,
         "age_days": 48,
         "releases": 10,
@@ -38104,7 +38105,7 @@
         "fanart": "https://images.launchbox-app.com/r2_162adaed-90ff-4004-b4d4-bf95e5dca1cd.jpg"
       },
       "quality_signals": {
-        "downloads": 2519,
+        "downloads": 2535,
         "stars": 34,
         "age_days": 38,
         "releases": 7,
@@ -38168,10 +38169,10 @@
         "fanart": "https://images.launchbox-app.com/c6167894-ab41-47a7-8db1-2f4850b35abb.jpg"
       },
       "quality_signals": {
-        "downloads": 8655,
-        "stars": 169,
-        "age_days": 46,
-        "releases": 14,
+        "downloads": 8852,
+        "stars": 170,
+        "age_days": 47,
+        "releases": 15,
         "contributors": 3,
         "ai": false,
         "emu": false,
@@ -38217,8 +38218,8 @@
         "platforms": [
           "windows-x86_64"
         ],
-        "latest_tag": "v0.6.1",
-        "published_at": "2026-12-14T07:28:40Z"
+        "latest_tag": "v0.6.2",
+        "published_at": "2026-12-16T03:04:07Z"
       },
       "lb": {
         "id": 810,
@@ -38229,10 +38230,10 @@
         "fanart": "https://images.launchbox-app.com/cd0361e7-47a2-4bcf-83a7-d97cf315966b.jpg"
       },
       "quality_signals": {
-        "downloads": 14795,
-        "stars": 87,
-        "age_days": 40,
-        "releases": 35,
+        "downloads": 15123,
+        "stars": 89,
+        "age_days": 41,
+        "releases": 36,
         "contributors": 2,
         "ai": false,
         "emu": false,
@@ -38293,8 +38294,8 @@
         "fanart": "https://images.launchbox-app.com/r2_907d1e3a-71a7-4b24-ad22-39dcb729635c.png"
       },
       "quality_signals": {
-        "downloads": 30182,
-        "stars": 357,
+        "downloads": 30616,
+        "stars": 373,
         "age_days": 75,
         "releases": 5,
         "contributors": 1,
